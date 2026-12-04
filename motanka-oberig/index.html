@@ -3,111 +3,153 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Лялька-оберіг у стилі мотанки, ручна робота</title>
-<meta name="description" content="Лялька-оберіг ручної роботи: вінок з різнокольорового бісеру, хрест на обличчі, коса з ниток, кулон-сова і ланцюжки. З петелькою, щоб повісити.">
-<meta property="og:title" content="Лялька-оберіг у стилі мотанки, ручна робота">
+<title>Мотанка в бісерному вінку · лялька-оберіг ручної роботи</title>
+<meta name="description" content="Лялька-оберіг ручної роботи: вінок з різнокольорового бісеру, хрест червоно-чорними нитками, сива коса, кулон-сова і ланцюжки. З петелькою, щоб повісити.">
+<meta property="og:title" content="Мотанка в бісерному вінку · лялька-оберіг ручної роботи">
 <meta property="og:image" content="img/hero.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Kurale&family=Golos+Text:wght@400;500;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/demo.css">
 <style>
-:root{--ink:#151214;--ink-2:#231d20;--red:#c4161c;--red-d:#9c0f14;--amber:#d99a1e;--cream:#f6efe4;--paper:#fffaf2;--text:#1c1719;--muted:#6f6468}
+:root{--night:#0e0b0c;--night-2:#1a1416;--red:#c0141c;--red-2:#e2323a;--amber:#e3a52a;--linen:#efe6d6;--linen-2:#e4d8c2;--ash:#b9b6bc;--ink:#1b1517;--soft:#9d9095}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{font-family:Manrope,system-ui,sans-serif;background:var(--paper);color:var(--text);line-height:1.6;font-size:16px;padding-bottom:76px}
-h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.05;font-weight:700}
-h2{font-size:38px;margin-bottom:28px}
+body{font-family:'Golos Text',system-ui,sans-serif;background:var(--night);color:var(--linen);line-height:1.6;font-size:16px;padding-bottom:78px}
+h1,h2,h3{font-family:Kurale,Georgia,serif;font-weight:400;line-height:1.05}
 img{display:block;max-width:100%;height:auto}
-section{padding:72px 20px}
-.wrap{max-width:1120px;margin:0 auto}
-.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;padding:17px 30px;border-radius:999px;border:0;font:800 16px Manrope,sans-serif;cursor:pointer;box-shadow:0 12px 30px -10px rgba(196,22,28,.7);transition:transform .2s,box-shadow .2s}
-.btn:hover{transform:translateY(-2px);box-shadow:0 18px 36px -12px rgba(196,22,28,.8)}
-.btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.wrap{max-width:1140px;margin:0 auto;padding:0 20px}
+.kick{font:700 12px 'Golos Text',sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--amber)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;padding:16px 28px;border:0;border-radius:6px;font:800 16px 'Golos Text',sans-serif;cursor:pointer;position:relative;transition:transform .2s,background .2s}
+.btn:after{content:'';position:absolute;inset:4px;border:1px dashed rgba(255,255,255,.55);border-radius:3px;pointer-events:none}
+.btn:hover{transform:translateY(-2px);background:var(--red-2)}
+.link{color:var(--linen);font-weight:700;text-decoration:none;border-bottom:1px dashed var(--amber);padding-bottom:2px}
 
-.hero{position:relative;overflow:hidden;background:radial-gradient(1000px 560px at 88% 8%,#f4dcc0 0,transparent 60%),radial-gradient(900px 500px at 0% 100%,#f3d6d2 0,transparent 55%),var(--cream);padding:28px 20px 72px}
-.hero .wrap{display:grid;gap:36px;align-items:center}
-.hero-photo{position:relative;max-width:460px;margin:0 auto}
-.hero-photo img{border-radius:50% 50% 28px 28px / 32% 32% 28px 28px;box-shadow:0 40px 80px -30px rgba(21,18,20,.6)}
-.hero-photo .seal{position:absolute;right:-8px;bottom:36px;background:var(--ink);color:#fff;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;text-align:center;font:700 13px/1.2 Manrope,sans-serif;letter-spacing:.04em;text-transform:uppercase;transform:rotate(-10deg);box-shadow:0 0 0 4px var(--amber),0 14px 30px -10px rgba(0,0,0,.4)}
-.hero-photo .seal b{display:block;font:700 30px 'Cormorant Garamond',serif;text-transform:none;letter-spacing:0;color:var(--amber)}
-.tag{display:inline-block;background:#fff;color:var(--red);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:18px;box-shadow:0 6px 18px -8px rgba(0,0,0,.2)}
-.hero h1{font-size:46px;margin-bottom:18px;color:var(--ink)}
-.hero h1 em{color:var(--red);font-style:italic}
-.lead{color:var(--muted);font-size:18px;margin-bottom:28px;max-width:520px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
-.note{font-size:14px;color:var(--muted);margin-top:18px}
+/* cross-stitch: rows of small red X's */
+.xs{height:14px;background-image:linear-gradient(45deg,transparent 40%,var(--red) 40% 60%,transparent 60%),linear-gradient(-45deg,transparent 40%,var(--red) 40% 60%,transparent 60%);background-size:14px 14px}
+.xs.black{background-image:linear-gradient(45deg,transparent 40%,var(--ink) 40% 60%,transparent 60%),linear-gradient(-45deg,transparent 40%,var(--ink) 40% 60%,transparent 60%)}
 
-.strip{background:var(--ink);color:#fff;padding:18px 0;border-top:3px solid var(--red);border-bottom:3px solid var(--red)}
-.strip .track span{font:italic 600 26px 'Cormorant Garamond',serif;white-space:nowrap;display:flex;align-items:center;gap:40px;padding-right:40px}
-.strip .track span:after{content:'✚';color:var(--amber);font-style:normal;font-size:18px}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:30px 0 70px;background:radial-gradient(700px 520px at 70% 30%,rgba(227,165,42,.16),transparent 65%),radial-gradient(600px 500px at 10% 90%,rgba(192,20,28,.22),transparent 60%),var(--night)}
+.hero .ghost{position:absolute;left:50%;bottom:-0.12em;transform:translateX(-50%);font:400 min(34vw,330px)/1 Kurale,serif;color:transparent;-webkit-text-stroke:1px rgba(239,230,214,.09);white-space:nowrap;pointer-events:none;user-select:none}
+.hero .wrap{position:relative;display:grid;gap:34px;align-items:center}
+.hero h1{font-size:50px;margin:14px 0 16px}
+.hero h1 span{color:var(--amber)}
+.hero .lead{color:#cfc4bb;font-size:18px;max-width:480px;margin-bottom:28px}
+.hero .row{display:flex;flex-wrap:wrap;gap:18px 24px;align-items:center}
+.hero .small{color:var(--soft);font-size:14px;margin-top:18px}
+.portrait{position:relative;width:min(100%,420px);margin:0 auto}
+.portrait .frame{position:relative;padding:14px;background:var(--night-2);border-radius:220px 220px 10px 10px;box-shadow:0 0 0 1px rgba(227,165,42,.35),0 50px 90px -40px rgba(0,0,0,.9)}
+.portrait .frame img{border-radius:206px 206px 4px 4px;width:100%}
+.portrait .frame:before{content:'';position:absolute;inset:-9px;border-radius:229px 229px 16px 16px;border:2px dashed rgba(192,20,28,.6);pointer-events:none}
+.badge{position:absolute;left:-10px;bottom:60px;width:124px;height:124px}
+.badge svg{width:100%;height:100%;animation:spin 18s linear infinite}
+.badge text{font:700 11.5px 'Golos Text',sans-serif;letter-spacing:.2em;fill:var(--linen);text-transform:uppercase}
+.badge b{position:absolute;inset:0;display:grid;place-items:center;color:var(--red-2);font-size:28px}
+.badge:before{content:'';position:absolute;inset:16px;border-radius:50%;background:var(--night)}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.badge svg{animation:none}}
 
-.details{background:var(--paper)}
-.grid{display:grid;gap:22px}
-.card{background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 20px 50px -30px rgba(21,18,20,.5)}
-.card img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .6s}
-.card:hover img{transform:scale(1.05)}
-.card .t{padding:20px 22px 24px}
-.card h3{font-size:26px;color:var(--ink);margin-bottom:6px}
-.card p{color:var(--muted)}
+/* rushnyk marquee */
+.strip.rush{background:var(--linen);color:var(--red);padding:0}
+.rush .xs{opacity:.95}
+.rush .track{padding:14px 0}
+.rush .track span{font:400 26px Kurale,serif;white-space:nowrap;display:flex;align-items:center;gap:34px;padding-right:34px}
+.rush .track span:after{content:'';width:18px;height:18px;background-image:linear-gradient(45deg,transparent 38%,var(--ink) 38% 62%,transparent 62%),linear-gradient(-45deg,transparent 38%,var(--ink) 38% 62%,transparent 62%)}
 
-.wide{background:linear-gradient(180deg,var(--cream),var(--paper))}
-.wide .pic{border-radius:32px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.45);max-width:440px;margin:0 auto}
-.wide .split{display:grid;gap:32px;align-items:center}
-.wide h2{margin-bottom:16px}
-.wide p{color:var(--muted);margin-bottom:12px;font-size:17px}
-.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
-.pills span{background:#fff;border:1px solid #eadccd;border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px}
-.pills i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+/* anatomy */
+.anat{padding:84px 0}
+.anat h2{font-size:44px;margin:10px 0 8px}
+.anat .sub{color:var(--soft);margin-bottom:34px;max-width:560px}
+.anat .grid{display:grid;gap:28px;align-items:start}
+.map{position:relative;border-radius:14px;overflow:hidden;max-width:460px;margin:0 auto;width:100%}
+.pin{position:absolute;width:38px;height:38px;margin:-19px 0 0 -19px;border-radius:50%;border:0;background:var(--red);color:#fff;font:800 15px 'Golos Text',sans-serif;cursor:pointer;box-shadow:0 0 0 4px rgba(14,11,12,.55);transition:transform .2s,background .2s}
+.pin:before{content:'';position:absolute;inset:-8px;border-radius:50%;border:2px solid var(--red-2);animation:ping 2.2s ease-out infinite;opacity:0}
+.pin.on{background:var(--amber);color:var(--night);transform:scale(1.15)}
+.pin.on:before{border-color:var(--amber)}
+@keyframes ping{0%{transform:scale(.7);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+@media (prefers-reduced-motion:reduce){.pin:before{animation:none}}
+.parts{list-style:none;display:grid;gap:10px}
+.parts li{display:grid;grid-template-columns:40px 1fr;gap:14px;padding:16px 18px;border-radius:10px;background:var(--night-2);border:1px solid transparent;cursor:pointer;transition:border-color .25s,background .25s}
+.parts li i{font-style:normal;width:32px;height:32px;border-radius:50%;display:grid;place-items:center;background:rgba(192,20,28,.25);color:var(--red-2);font-weight:800}
+.parts li h3{font-size:24px;color:var(--linen)}
+.parts li p{color:#bdb1ab;font-size:15px;max-height:0;overflow:hidden;transition:max-height .35s ease}
+.parts li.on{border-color:rgba(227,165,42,.6);background:#221a1c}
+.parts li.on i{background:var(--amber);color:var(--night)}
+.parts li.on p{max-height:140px;margin-top:4px}
 
-.gift{background:var(--ink);color:#fff;overflow:hidden}
-.gift .split{display:grid;gap:32px;align-items:center}
-.gift h2{color:#fff}
-.gift p{color:#d8ccc6;font-size:17px;margin-bottom:12px}
-.gift img{border-radius:50%;width:min(320px,80%);margin:0 auto;box-shadow:0 0 0 10px rgba(217,154,30,.18),0 0 0 22px rgba(196,22,28,.12)}
-.for{display:grid;gap:12px;margin-top:20px}
-.for div{background:rgba(255,255,255,.07);border-radius:18px;padding:14px 18px;font-weight:600}
+/* front / back */
+.turn{background:var(--linen);color:var(--ink);padding:84px 0}
+.turn .grid{display:grid;gap:34px;align-items:center}
+.flip{position:relative;max-width:420px;margin:0 auto;width:100%;aspect-ratio:900/1275;border-radius:12px;overflow:hidden;box-shadow:0 40px 70px -40px rgba(0,0,0,.6)}
+.flip img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s ease,transform .8s ease}
+.flip img.off{opacity:0;transform:scale(1.04)}
+.seg{display:inline-flex;background:#fff;border-radius:8px;padding:5px;box-shadow:inset 0 0 0 1px var(--linen-2);margin-bottom:26px}
+.seg button{border:0;background:transparent;padding:11px 22px;border-radius:5px;font:700 15px 'Golos Text',sans-serif;color:var(--ink);cursor:pointer}
+.seg button.on{background:var(--ink);color:var(--linen)}
+.turn h2{font-size:44px;margin:10px 0 14px}
+.turn p{color:#5e5357;font-size:17px;margin-bottom:12px}
+.turn .kick{color:var(--red)}
+.beads{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.beads span{display:flex;align-items:center;gap:8px;font-weight:700;font-size:14px;background:#fff;padding:7px 14px 7px 8px;border-radius:999px}
+.beads span i{width:18px;height:18px;border-radius:50%;box-shadow:inset -3px -3px 5px rgba(0,0,0,.3),inset 2px 2px 4px rgba(255,255,255,.5)}
 
-.steps ol{list-style:none;display:grid;gap:18px;counter-reset:s}
-.steps li{background:#fff;border-radius:24px;padding:24px 24px 24px 84px;position:relative;box-shadow:0 14px 40px -28px rgba(0,0,0,.4)}
-.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:22px;top:22px;width:44px;height:44px;border-radius:50%;background:var(--red);color:#fff;display:grid;place-items:center;font:700 24px 'Cormorant Garamond',serif}
-.steps h3{font-size:24px;color:var(--ink)}
-.steps p{color:var(--muted)}
+/* where to hang: beads on a thread */
+.hang{padding:84px 0;background:radial-gradient(600px 300px at 50% 0,rgba(192,20,28,.18),transparent 70%),var(--night)}
+.hang h2{font-size:44px;text-align:center;margin:10px 0 40px}
+.hang .kick{display:block;text-align:center}
+.thread{position:relative;display:grid;gap:30px;max-width:900px;margin:0 auto}
+.thread:before{content:'';position:absolute;left:50%;top:0;bottom:0;border-left:2px dashed rgba(227,165,42,.45)}
+.bead{position:relative;text-align:center;background:var(--night);padding:6px 0}
+.bead .o{width:120px;height:120px;border-radius:50%;margin:0 auto 14px;display:grid;place-items:center;font-size:44px;background:radial-gradient(circle at 35% 30%,#3a2a2e,#140f11 70%);box-shadow:0 0 0 3px var(--amber),0 0 0 9px rgba(227,165,42,.15)}
+.bead h3{font-size:26px}
+.bead p{color:var(--soft);max-width:260px;margin:4px auto 0;font-size:15px}
 
-.faq{background:var(--cream)}
-details{background:#fff;border-radius:20px;margin-bottom:12px;padding:0 24px;max-width:820px}
-summary{cursor:pointer;font-weight:800;padding:20px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary:after{content:'+';color:var(--red);font-size:26px;line-height:1}
-details[open] summary:after{content:'−'}
-details p{padding-bottom:20px;color:var(--muted)}
+/* how to order */
+.how{background:var(--night-2);padding:84px 0}
+.how .grid{display:grid;gap:40px}
+.how h2{font-size:44px;margin:10px 0 0}
+.steps{list-style:none;position:relative;padding-left:46px}
+.steps:before{content:'';position:absolute;left:15px;top:8px;bottom:8px;border-left:3px dotted var(--red)}
+.steps li{position:relative;margin-bottom:28px}
+.steps li:last-child{margin-bottom:0}
+.steps li:before{content:'';position:absolute;left:-40px;top:6px;width:20px;height:20px;background-image:linear-gradient(45deg,transparent 36%,var(--amber) 36% 64%,transparent 64%),linear-gradient(-45deg,transparent 36%,var(--amber) 36% 64%,transparent 64%)}
+.steps h3{font-size:26px}
+.steps p{color:#bdb1ab}
+.qa{display:grid;gap:22px;margin-top:10px}
+.qa div{border-left:3px solid var(--red);padding:2px 0 2px 18px}
+.qa h3{font-size:22px;color:var(--amber);margin-bottom:4px}
+.qa p{color:#bdb1ab;font-size:15px}
 
-.order{background:radial-gradient(800px 400px at 50% 0,#f6e2cf,transparent 70%),var(--paper)}
-.order .wrap{max-width:560px;text-align:center}
-.order p.sub{color:var(--muted);margin-bottom:8px}
-form{background:#fff;padding:30px 24px;border-radius:32px;text-align:left;margin-top:24px;box-shadow:0 30px 70px -40px rgba(21,18,20,.6)}
-label{display:block;font-weight:800;font-size:14px;margin-bottom:8px}
-input,textarea{width:100%;padding:16px 18px;border:2px solid #ebdfd2;border-radius:16px;font:16px Manrope,sans-serif;margin-bottom:20px;background:var(--paper);color:var(--text)}
-textarea{min-height:90px;resize:vertical}
-input:focus,textarea:focus{outline:none;border-color:var(--ink)}
-form .btn{width:100%;justify-content:center}
+/* order form as a rushnyk */
+.order{padding:84px 0 96px;background:var(--night)}
+.towel{max-width:560px;margin:0 auto;background:var(--linen);color:var(--ink);border-radius:4px;overflow:hidden;box-shadow:0 50px 90px -50px rgba(0,0,0,.9)}
+.towel .in{padding:30px 26px 32px}
+.towel h2{font-size:40px;text-align:center}
+.towel .sub{text-align:center;color:#665a5e;margin:8px 0 22px}
+label{display:block;font-weight:800;font-size:14px;margin-bottom:7px}
+input,textarea{width:100%;padding:15px 16px;border:0;border-bottom:2px solid #cdbda3;border-radius:4px 4px 0 0;font:16px 'Golos Text',sans-serif;margin-bottom:20px;background:#f8f2e8;color:var(--ink)}
+textarea{min-height:86px;resize:vertical}
+input:focus,textarea:focus{outline:none;border-bottom-color:var(--red);background:#fff}
+form .btn{width:100%}
 
-footer{background:#0d0b0c;color:#bfb3ad;padding:40px 20px;text-align:center;font-size:14px}
-footer a{color:#fff}
-.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,250,242,.95);backdrop-filter:blur(8px);padding:12px 16px;border-top:1px solid #eadccd;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.sticky span{font:700 20px 'Cormorant Garamond',serif;color:var(--ink)}
-.sticky .btn{padding:12px 22px;font-size:15px}
-@media(min-width:820px){
- section{padding:104px 32px}
- h2{font-size:52px}
- .hero{padding:56px 32px 110px}
- .hero .wrap{grid-template-columns:1.1fr .9fr;gap:72px}
- .hero-photo{order:2}
- .hero h1{font-size:72px}
- .grid{grid-template-columns:repeat(3,1fr)}
- .wide .split{grid-template-columns:1fr 1.1fr;gap:64px}
- .gift .split{grid-template-columns:.8fr 1.2fr;gap:64px}
- .for{grid-template-columns:1fr 1fr}
- .steps ol{grid-template-columns:repeat(3,1fr)}
+footer{padding:36px 20px;text-align:center;font-size:14px;color:var(--soft);border-top:1px solid #2a2124}
+footer a{color:var(--linen)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(14,11,12,.94);backdrop-filter:blur(8px);padding:12px 16px;border-top:1px solid #2f2528;display:flex;align-items:center;justify-content:space-between;gap:14px}
+.sticky span{font:400 21px Kurale,serif}
+.sticky .btn{padding:12px 20px;font-size:15px}
+
+@media(min-width:860px){
+ .wrap{padding:0 32px}
+ .hero{padding:60px 0 110px}
+ .hero .wrap{grid-template-columns:1fr 1fr;gap:70px}
+ .hero h1{font-size:78px}
+ .anat .grid{grid-template-columns:1.05fr 1fr;gap:56px;align-items:center}
+ .anat h2,.turn h2,.hang h2,.how h2{font-size:60px}
+ .turn .grid{grid-template-columns:1fr 1.1fr;gap:70px}
+ .thread{grid-template-columns:repeat(3,1fr)}
+ .thread:before{left:0;right:0;top:66px;bottom:auto;border-left:0;border-top:2px dashed rgba(227,165,42,.45)}
+ .bead{background:transparent}
+ .how .grid{grid-template-columns:1fr 1fr;gap:80px}
  .sticky{display:none}
  body{padding-bottom:0}
 }
@@ -116,109 +158,143 @@ footer a{color:#fff}
 <body data-site="motanka-oberig">
 <div class="demo-ribbon">Демо-сайт від Lid-CRM за фото з Threads (@bogjakorovka23). Форма нікуди не надсилає дані. <a data-lid href="https://lid-crm.app/">Хочу такий сайт →</a></div>
 
-<section class="hero">
+<header class="hero">
+ <div class="ghost" aria-hidden="true">оберіг</div>
  <div class="wrap">
-  <div class="hero-photo" data-motion>
-   <img data-parallax src="img/hero.jpg" width="900" height="1275" alt="Лялька-оберіг з вінком із бісеру, хрестом на обличчі та кулоном-совою">
-   <div class="seal"><span><b>✚</b>ручна<br>робота</span></div>
-  </div>
   <div data-motion>
-   <span class="tag">Лялька-оберіг</span>
-   <h1>Мотанка <em>у бісерному вінку</em></h1>
-   <p class="lead">Вінок з різнокольорового бісеру, хрест червоно-чорними нитками на обличчі, сива коса до пояса і кулон-сова на намисті. З петелькою, щоб повісити.</p>
-   <div class="cta"><a class="btn" href="#order">Дізнатися ціну</a><a class="btn ghost" href="#details">Роздивитись деталі</a></div>
-   <p class="note">Ціну, терміни й доставку підкаже майстриня.</p>
+   <span class="kick">лялька-оберіг · ручна робота</span>
+   <h1>Мотанка в <span>бісерному</span> вінку</h1>
+   <p class="lead">Обличчя з хрестом червоно-чорними нитками, сива коса до самого низу, кулон-сова і ланцюжки. Зверху петелька, щоб повісити в авто чи вдома.</p>
+   <div class="row"><a class="btn" href="#order">Дізнатися ціну</a><a class="link" href="#anat">Роздивитись кожну деталь ↓</a></div>
+   <p class="small">Ціну, терміни й доставку підкаже майстриня.</p>
+  </div>
+  <div class="portrait" data-motion>
+   <div class="frame"><img data-parallax src="img/hero.jpg" width="900" height="1275" alt="Лялька-оберіг у бісерному вінку з хрестом на обличчі та кулоном-совою"></div>
+   <div class="badge" aria-hidden="true">
+    <svg viewBox="0 0 124 124"><defs><path id="ring" d="M62,62 m-48,0 a48,48 0 1,1 96,0 a48,48 0 1,1 -96,0"/></defs><text textLength="296" lengthAdjust="spacing"><textPath href="#ring" textLength="296" lengthAdjust="spacing">ручна робота ✦ оберіг ✦</textPath></text></svg>
+    <b>✚</b>
+   </div>
+  </div>
+ </div>
+</header>
+
+<section class="strip rush" aria-label="Коротко">
+ <div class="xs"></div>
+ <div class="track"><span>вінок з бісеру</span><span>хрест на обличчі</span><span>сива коса</span><span>кулон-сова</span><span>ланцюжки</span><span>петелька</span></div>
+ <div class="xs black"></div>
+</section>
+
+<section class="anat" id="anat">
+ <div class="wrap">
+  <span class="kick">анатомія оберега</span>
+  <h2>Торкніться точки на фото</h2>
+  <p class="sub">Кожна деталь зроблена окремо. Натисніть на цифру, щоб дізнатися, що це.</p>
+  <div class="grid">
+   <div class="map" data-motion>
+    <img src="img/hero.jpg" width="900" height="1275" alt="Лялька-оберіг з позначеними деталями" loading="lazy">
+    <button class="pin on" style="left:25.5%;top:26%" data-k="0" aria-label="Вінок з бісеру">1</button>
+    <button class="pin" style="left:54%;top:30.6%" data-k="1" aria-label="Хрест на обличчі">2</button>
+    <button class="pin" style="left:30.5%;top:58%" data-k="2" aria-label="Сива коса">3</button>
+    <button class="pin" style="left:62%;top:50%" data-k="3" aria-label="Червоне намисто">4</button>
+    <button class="pin" style="left:53.5%;top:68%" data-k="4" aria-label="Кулон-сова">5</button>
+    <button class="pin" style="left:70%;top:80%" data-k="5" aria-label="Ланцюжки">6</button>
+   </div>
+   <ol class="parts" data-motion="stagger">
+    <li class="on" data-k="0"><i>1</i><div><h3>Вінок з бісеру</h3><p>Бурштиновий, червоний, синій, зелений і чорний бісер зібраний пишним вінком навколо голови.</p></div></li>
+    <li data-k="1"><i>2</i><div><h3>Хрест на обличчі</h3><p>Обличчя без рис, з хрестом червоними й чорними нитками, як у традиційних мотанок.</p></div></li>
+    <li data-k="2"><i>3</i><div><h3>Сива коса</h3><p>Волосся з сірих ниток спадає до самого низу, ззаду перехоплене навхрест.</p></div></li>
+    <li data-k="3"><i>4</i><div><h3>Червоне намисто</h3><p>Під шиєю тугий разок червоного бісеру.</p></div></li>
+    <li data-k="4"><i>5</i><div><h3>Кулон-сова</h3><p>Срібляста сова на чорному намисті з бісеру.</p></div></li>
+    <li data-k="5"><i>6</i><div><h3>Ланцюжки</h3><p>Чорне вбрання обвите ланцюжками, які спадають донизу кількома рядами.</p></div></li>
+   </ol>
   </div>
  </div>
 </section>
 
-<section class="strip" aria-label="Коротко"><div class="track"><span>ручна робота</span><span>вінок з бісеру</span><span>хрест на обличчі</span><span>кулон-сова</span><span>коса з ниток</span><span>з петелькою</span></div></section>
-
-<section class="details" id="details">
- <div class="wrap">
-  <h2 data-motion>Роздивіться ближче</h2>
-  <div class="grid" data-motion="stagger">
-   <div class="card"><img src="img/vinok.jpg" width="600" height="600" alt="Вінок з бурштинового, червоного, синього й зеленого бісеру" loading="lazy"><div class="t"><h3>Вінок з бісеру</h3><p>Бурштиновий, червоний, синій, зелений і чорний бісер зібраний пишним вінком навколо голови.</p></div></div>
-   <div class="card"><img src="img/owl.jpg" width="500" height="500" alt="Кулон-сова на чорному намисті та червоне намисто з бісеру" loading="lazy"><div class="t"><h3>Кулон-сова</h3><p>Срібляста сова на чорному намисті, під шиєю червоне намисто з бісеру, по боках ланцюжки.</p></div></div>
-   <div class="card"><img src="img/braid.jpg" width="600" height="600" alt="Сиве волосся з ниток, перехоплене навхрест" loading="lazy"><div class="t"><h3>Коса з ниток</h3><p>Сиве волосся з ниток спадає до самого низу, ззаду перехоплене навхрест.</p></div></div>
-  </div>
- </div>
-</section>
-
-<section class="wide">
- <div class="wrap split">
-  <div class="pic" data-motion><img src="img/back.jpg" width="900" height="1275" alt="Лялька-оберіг ззаду: вінок і коса з ниток" loading="lazy"></div>
+<section class="turn">
+ <div class="wrap grid">
   <div data-motion>
-   <h2>Гарна з усіх боків</h2>
-   <p>Спереду вінок, хрест і кулон, ззаду довга коса з ниток. Чорне вбрання прикрашене ланцюжками, що спадають до низу.</p>
-   <p>Зверху петелька: ляльку можна повісити в авто, на стіну чи над ліжком.</p>
-   <div class="pills">
-    <span><i style="background:#d99a1e"></i>бурштиновий</span>
-    <span><i style="background:#c4161c"></i>червоний</span>
-    <span><i style="background:#151214"></i>чорний</span>
-    <span><i style="background:#b9bcc4"></i>сивий</span>
+   <div class="flip">
+    <img id="fFront" src="img/hero.jpg" width="900" height="1275" alt="Лялька спереду" loading="lazy">
+    <img id="fBack" class="off" src="img/back.jpg" width="900" height="1275" alt="Лялька ззаду, видно косу з ниток" loading="lazy">
+   </div>
+  </div>
+  <div data-motion>
+   <span class="kick">поверніть її</span>
+   <h2>Гарна з обох боків</h2>
+   <div class="seg" role="group" aria-label="Вигляд"><button class="on" type="button" data-side="front">Спереду</button><button type="button" data-side="back">Ззаду</button></div>
+   <p>Спереду вінок, хрест і сова. Ззаду густа коса з ниток, а вінок видно й з цього боку.</p>
+   <p>Коли лялька висить в авто, вона крутиться і її видно з усіх боків. Тут роздивитись можна і так, і так.</p>
+   <div class="beads">
+    <span><i style="background:#e3a52a"></i>бурштиновий</span>
+    <span><i style="background:#c0141c"></i>червоний</span>
+    <span><i style="background:#2a52b8"></i>синій</span>
+    <span><i style="background:#2f8f3a"></i>зелений</span>
+    <span><i style="background:#141011"></i>чорний</span>
    </div>
   </div>
  </div>
 </section>
 
-<section class="gift">
- <div class="wrap split">
-  <img src="img/face.jpg" width="600" height="600" alt="Обличчя ляльки з хрестом червоно-чорними нитками" loading="lazy" data-motion>
-  <div data-motion>
-   <h2>Подарунок з характером</h2>
-   <p>Обличчя без рис, з хрестом червоно-чорними нитками, як у традиційних мотанок. Такий оберіг не сплутаєш із магазинною іграшкою.</p>
-   <div class="for" data-motion="stagger">
-    <div>🚗 Тому, хто багато за кермом</div>
-    <div>🏡 На новосілля</div>
-    <div>🧵 Тій, хто любить handmade</div>
-    <div>🎁 Як подарунок, що не загубиться серед інших</div>
-   </div>
+<section class="hang">
+ <div class="wrap">
+  <span class="kick">куди повісити</span>
+  <h2>Петелька зверху, місце обирайте самі</h2>
+  <div class="thread" data-motion="stagger">
+   <div class="bead"><div class="o">🚗</div><h3>В авто</h3><p>На дзеркало заднього виду, як на фото майстрині.</p></div>
+   <div class="bead"><div class="o">🏡</div><h3>Удома</h3><p>На стіну, над дверима чи біля ліжка.</p></div>
+   <div class="bead"><div class="o">🎁</div><h3>У подарунок</h3><p>Тому, хто любить речі ручної роботи.</p></div>
   </div>
  </div>
 </section>
 
-<section class="steps">
- <div class="wrap">
-  <h2 data-motion>Як замовити</h2>
-  <ol data-motion="stagger">
-   <li><h3>Залиште телефон</h3><p>Ім'я та номер у формі нижче. Можна одразу написати побажання.</p></li>
-   <li><h3>Майстриня зателефонує</h3><p>Розкаже ціну, терміни й чи можна інші кольори.</p></li>
-   <li><h3>Домовитесь про доставку</h3><p>Зручним для вас способом.</p></li>
-  </ol>
- </div>
-</section>
-
-<section class="faq">
- <div class="wrap">
-  <h2 data-motion>Питання</h2>
-  <div data-motion="stagger">
-   <details><summary>Скільки коштує лялька?</summary><p>Ціну називає майстриня. Залиште телефон у формі, і вам зателефонують.</p></details>
-   <details><summary>Можна зробити в інших кольорах?</summary><p>Напишіть у формі, який вінок чи кулон хочете. Майстриня скаже, чи це можливо і скільки часу займе.</p></details>
-   <details><summary>Як її повісити?</summary><p>Зверху є петелька зі шнурка. Ляльку можна повісити на дзеркало в авто, на гачок чи цвях на стіні.</p></details>
+<section class="how">
+ <div class="wrap grid">
+  <div data-motion>
+   <span class="kick">як замовити</span>
+   <h2>Три стібки до замовлення</h2>
+   <ol class="steps" style="margin-top:28px">
+    <li><h3>Залиште телефон</h3><p>Ім'я та номер у формі нижче, побажання можна дописати.</p></li>
+    <li><h3>Майстриня зателефонує</h3><p>Розкаже ціну, терміни й чи можна інші кольори бісеру.</p></li>
+    <li><h3>Домовитесь про доставку</h3><p>Зручним для вас способом.</p></li>
+   </ol>
+  </div>
+  <div data-motion>
+   <span class="kick">питання</span>
+   <div class="qa" style="margin-top:22px">
+    <div><h3>Скільки коштує?</h3><p>Ціну називає майстриня. Залиште телефон, і вам зателефонують.</p></div>
+    <div><h3>Можна в інших кольорах?</h3><p>Напишіть у побажаннях, який вінок чи кулон хочете. Майстриня скаже, чи це можливо.</p></div>
+    <div><h3>Як її повісити?</h3><p>Зверху є петелька зі шнурка: на дзеркало в авто, гачок чи цвях на стіні.</p></div>
+   </div>
   </div>
  </div>
 </section>
 
 <section class="order" id="order">
- <div class="wrap" data-motion>
-  <h2>Дізнатися ціну</h2>
-  <p class="sub">Залиште ім'я та телефон. Майстриня зв'яжеться з вами.</p>
-  <form data-demo>
-   <input type="hidden" name="product" value="Лялька-оберіг у бісерному вінку">
-   <label for="name">Ваше ім'я</label>
-   <input id="name" name="name" type="text" required autocomplete="name" placeholder="Наприклад, Олена">
-   <label for="phone">Телефон</label>
-   <input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+38 (0__) ___-__-__" maxlength="19">
-   <label for="wish">Побажання (необов'язково)</label>
-   <textarea id="wish" name="wish" placeholder="Наприклад, вінок у синіх кольорах"></textarea>
-   <button class="btn" type="submit">Надіслати заявку</button>
-  </form>
+ <div class="wrap">
+  <div class="towel" data-motion>
+   <div class="xs"></div>
+   <div class="in">
+    <h2>Дізнатися ціну</h2>
+    <p class="sub">Залиште ім'я та телефон. Майстриня зв'яжеться з вами.</p>
+    <form data-demo>
+     <input type="hidden" name="product" value="Мотанка в бісерному вінку">
+     <label for="name">Ваше ім'я</label>
+     <input id="name" name="name" type="text" required autocomplete="name" placeholder="Наприклад, Олена">
+     <label for="phone">Телефон</label>
+     <input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+38 (0__) ___-__-__" maxlength="19">
+     <label for="wish">Побажання (необов'язково)</label>
+     <textarea id="wish" name="wish" placeholder="Наприклад, вінок у синіх кольорах"></textarea>
+     <button class="btn" type="submit">Надіслати заявку</button>
+    </form>
+   </div>
+   <div class="xs black"></div>
+  </div>
  </div>
 </section>
 
 <footer>Демо, зібране <a data-lid href="https://lid-crm.app/">Lid-CRM</a> за фото з Threads. Фото товару належить автору.</footer>
-<div class="sticky"><span>Лялька-оберіг</span><a class="btn" href="#order">Дізнатися ціну</a></div>
+<div class="sticky"><span>Мотанка-оберіг</span><a class="btn" href="#order">Дізнатися ціну</a></div>
 
 <div class="demo-modal" id="demoModal" hidden>
  <div class="demo-card" role="dialog" aria-modal="true" aria-labelledby="dmT">
@@ -231,5 +307,34 @@ footer a{color:#fff}
  </div>
 </div>
 <script src="../assets/demo.js" defer></script>
+<script>
+// Anatomy: a pin and its list item light up together; until the visitor taps, the parts cycle on their own.
+(function () {
+    const pins = [...document.querySelectorAll('.pin')];
+    const items = [...document.querySelectorAll('.parts li')];
+    let cur = 0, auto = null, touched = false;
+    function show(k) {
+        cur = k;
+        pins.forEach((p) => p.classList.toggle('on', +p.dataset.k === k));
+        items.forEach((li) => li.classList.toggle('on', +li.dataset.k === k));
+    }
+    const stop = () => { clearInterval(auto); auto = null; };
+    [...pins, ...items].forEach((el) => el.addEventListener('click', () => { touched = true; stop(); show(+el.dataset.k); }));
+    if (!matchMedia('(prefers-reduced-motion: reduce)').matches && 'IntersectionObserver' in window) {
+        new IntersectionObserver((es) => es.forEach((e) => {
+            if (e.isIntersecting && !touched && auto === null) auto = setInterval(() => show((cur + 1) % pins.length), 3200);
+            if (!e.isIntersecting) stop();
+        }), { threshold: 0.4 }).observe(document.querySelector('.map'));
+    }
+    // Front / back.
+    const front = document.getElementById('fFront'), back = document.getElementById('fBack');
+    document.querySelectorAll('.seg button').forEach((b) => b.addEventListener('click', () => {
+        document.querySelectorAll('.seg button').forEach((x) => x.classList.toggle('on', x === b));
+        const isBack = b.dataset.side === 'back';
+        front.classList.toggle('off', isBack);
+        back.classList.toggle('off', !isBack);
+    }));
+})();
+</script>
 </body>
 </html>
