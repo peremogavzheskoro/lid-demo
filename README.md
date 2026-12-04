@@ -1,7 +1,7 @@
 # Демо-сайти Lid-CRM для людей з Threads
 
 Гілка `sites` репозиторію lid-threads (orphan, без коду коннектора). Публікується в публічний репозиторій
-`PobedazaNami/lid-demo` (гілка `main`) → GitHub Pages: `https://pobedazanami.github.io/lid-demo/<slug>/`.
+`peremogavzheskoro/lid-demo` (гілка `main`) → GitHub Pages: `https://peremogavzheskoro.github.io/lid-demo/<slug>/`.
 
 Локально гілка лежить у `D:\projekt\lid-threads\sites` (git worktree; у master ця папка в .gitignore).
 
