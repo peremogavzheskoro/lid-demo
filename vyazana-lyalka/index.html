@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>В'язана лялька-принцеса ручної роботи</title>
+<meta name="description" content="В'язана гачком лялька-принцеса: руді локони, вінок із троянд, перлинки і чарівна паличка. Ручна робота.">
+<meta property="og:title" content="В'язана лялька-принцеса ручної роботи">
+<meta property="og:image" content="img/hero.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/demo.css">
+<style>
+:root{--navy:#1c2a6b;--navy-d:#121c4d;--crimson:#c8173a;--rust:#a9471f;--cream:#f8f1e7;--paper:#fffaf3;--lav:#8e7cc3;--text:#1d1a26;--muted:#6c6577}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--paper);color:var(--text);line-height:1.6;font-size:16px;padding-bottom:76px}
+h1,h2,h3{font-family:'Cormorant Garamond',Georgia,serif;line-height:1.05;font-weight:700}
+h2{font-size:38px;margin-bottom:28px}
+img{display:block;max-width:100%;height:auto}
+section{padding:72px 20px}
+.wrap{max-width:1120px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--crimson);color:#fff;text-decoration:none;font-weight:800;padding:17px 30px;border-radius:999px;border:0;font:800 16px Manrope,sans-serif;cursor:pointer;box-shadow:0 12px 30px -10px rgba(200,23,58,.7);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 18px 36px -12px rgba(200,23,58,.8)}
+.btn.ghost{background:transparent;color:var(--navy);box-shadow:inset 0 0 0 2px var(--navy)}
+
+.hero{position:relative;overflow:hidden;background:radial-gradient(1200px 600px at 85% 10%,#e9e2f7 0,transparent 60%),radial-gradient(900px 500px at 0% 100%,#f6dfe3 0,transparent 55%),var(--cream);padding:28px 20px 72px}
+.hero .wrap{display:grid;gap:36px;align-items:center}
+.hero-photo{position:relative}
+.hero-photo img{border-radius:48% 48% 28px 28px / 36% 36% 28px 28px;box-shadow:0 40px 80px -30px rgba(28,42,107,.55)}
+.hero-photo .seal{position:absolute;right:-6px;bottom:28px;background:var(--navy);color:#fff;width:112px;height:112px;border-radius:50%;display:grid;place-items:center;text-align:center;font:700 13px/1.2 Manrope,sans-serif;letter-spacing:.04em;text-transform:uppercase;transform:rotate(-10deg);box-shadow:0 14px 30px -10px rgba(0,0,0,.4)}
+.hero-photo .seal b{display:block;font:700 30px 'Cormorant Garamond',serif;text-transform:none;letter-spacing:0}
+.tag{display:inline-block;background:#fff;color:var(--crimson);font-weight:800;font-size:13px;letter-spacing:.08em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:18px;box-shadow:0 6px 18px -8px rgba(0,0,0,.2)}
+.hero h1{font-size:46px;margin-bottom:18px;color:var(--navy-d)}
+.hero h1 em{color:var(--crimson);font-style:italic}
+.lead{color:var(--muted);font-size:18px;margin-bottom:28px;max-width:520px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;align-items:center}
+.note{font-size:14px;color:var(--muted);margin-top:18px}
+
+.strip{background:var(--navy);color:#fff;padding:18px 0}
+.strip .track span{font:italic 600 26px 'Cormorant Garamond',serif;white-space:nowrap;display:flex;align-items:center;gap:40px;padding-right:40px}
+.strip .track span:after{content:'✦';color:#ffcf6b;font-style:normal;font-size:18px}
+
+.details{background:var(--paper)}
+.grid{display:grid;gap:22px}
+.card{background:#fff;border-radius:28px;overflow:hidden;box-shadow:0 20px 50px -30px rgba(28,42,107,.45)}
+.card img{width:100%;aspect-ratio:1/1;object-fit:cover;transition:transform .6s}
+.card:hover img{transform:scale(1.05)}
+.card .t{padding:20px 22px 24px}
+.card h3{font-size:26px;color:var(--navy-d);margin-bottom:6px}
+.card p{color:var(--muted)}
+
+.wide{background:linear-gradient(180deg,var(--cream),var(--paper))}
+.wide .pic{border-radius:32px;overflow:hidden;box-shadow:0 30px 60px -30px rgba(0,0,0,.4)}
+.wide .split{display:grid;gap:32px;align-items:center}
+.wide h2{margin-bottom:16px}
+.wide p{color:var(--muted);margin-bottom:12px;font-size:17px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.pills span{background:#fff;border:1px solid #eadfd2;border-radius:999px;padding:8px 16px;font-weight:600;font-size:14px}
+.pills i{display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:8px;vertical-align:-1px}
+
+.gift{background:var(--navy-d);color:#fff;overflow:hidden}
+.gift .split{display:grid;gap:32px;align-items:center}
+.gift h2{color:#fff}
+.gift p{color:#c9cbe6;font-size:17px;margin-bottom:12px}
+.gift img{border-radius:50%;width:min(320px,80%);margin:0 auto;box-shadow:0 0 0 10px rgba(255,255,255,.06),0 0 0 22px rgba(255,255,255,.03)}
+.for{display:grid;gap:12px;margin-top:20px}
+.for div{background:rgba(255,255,255,.07);border-radius:18px;padding:14px 18px;font-weight:600}
+
+.steps ol{list-style:none;display:grid;gap:18px;counter-reset:s}
+.steps li{background:#fff;border-radius:24px;padding:24px 24px 24px 84px;position:relative;box-shadow:0 14px 40px -28px rgba(0,0,0,.4)}
+.steps li:before{counter-increment:s;content:counter(s);position:absolute;left:22px;top:22px;width:44px;height:44px;border-radius:50%;background:var(--crimson);color:#fff;display:grid;place-items:center;font:700 24px 'Cormorant Garamond',serif}
+.steps h3{font-size:24px;color:var(--navy-d)}
+.steps p{color:var(--muted)}
+
+.faq{background:var(--cream)}
+details{background:#fff;border-radius:20px;margin-bottom:12px;padding:0 24px;max-width:820px}
+summary{cursor:pointer;font-weight:800;padding:20px 0;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';color:var(--crimson);font-size:26px;line-height:1}
+details[open] summary:after{content:'−'}
+details p{padding-bottom:20px;color:var(--muted)}
+
+.order{background:radial-gradient(800px 400px at 50% 0,#efe7fb,transparent 70%),var(--paper)}
+.order .wrap{max-width:560px;text-align:center}
+.order p.sub{color:var(--muted);margin-bottom:8px}
+form{background:#fff;padding:30px 24px;border-radius:32px;text-align:left;margin-top:24px;box-shadow:0 30px 70px -40px rgba(28,42,107,.6)}
+label{display:block;font-weight:800;font-size:14px;margin-bottom:8px}
+input,textarea{width:100%;padding:16px 18px;border:2px solid #e9e1d6;border-radius:16px;font:16px Manrope,sans-serif;margin-bottom:20px;background:var(--paper);color:var(--text)}
+textarea{min-height:90px;resize:vertical}
+input:focus,textarea:focus{outline:none;border-color:var(--navy)}
+form .btn{width:100%;justify-content:center}
+
+footer{background:#0f1533;color:#b9bdd8;padding:40px 20px;text-align:center;font-size:14px}
+footer a{color:#fff}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,250,243,.95);backdrop-filter:blur(8px);padding:12px 16px;border-top:1px solid #eadfd2;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.sticky span{font:700 20px 'Cormorant Garamond',serif;color:var(--navy-d)}
+.sticky .btn{padding:12px 22px;font-size:15px}
+@media(min-width:820px){
+ section{padding:104px 32px}
+ h2{font-size:52px}
+ .hero{padding:56px 32px 110px}
+ .hero .wrap{grid-template-columns:1.05fr .95fr;gap:72px}
+ .hero-photo{order:2}
+ .hero h1{font-size:72px}
+ .grid{grid-template-columns:repeat(3,1fr)}
+ .wide .split{grid-template-columns:1.2fr 1fr;gap:64px}
+ .gift .split{grid-template-columns:.8fr 1.2fr;gap:64px}
+ .for{grid-template-columns:1fr 1fr}
+ .steps ol{grid-template-columns:repeat(3,1fr)}
+ .sticky{display:none}
+ body{padding-bottom:0}
+}
+</style>
+</head>
+<body data-site="vyazana-lyalka">
+<div class="demo-ribbon">Демо-сайт від Lid-CRM за фото з Threads (@tetiana.kholodniuk). Форма нікуди не надсилає дані. <a data-lid href="https://lid-crm.app/">Хочу такий сайт →</a></div>
+
+<section class="hero">
+ <div class="wrap">
+  <div class="hero-photo" data-motion>
+   <img data-parallax src="img/hero.jpg" width="1100" height="1100" alt="В'язана лялька-принцеса в синій сукні з чарівною паличкою">
+   <div class="seal"><span><b>♥</b>ручна<br>робота</span></div>
+  </div>
+  <div data-motion>
+   <span class="tag">В'язана гачком</span>
+   <h1>Лялька-принцеса <em>в синій сукні</em></h1>
+   <p class="lead">Руді локони до пояса, вінок із троянд, намисто з перлинками і чарівна паличка-зірка. Зв'язана вручну, петелька за петелькою.</p>
+   <div class="cta"><a class="btn" href="#order">Дізнатися ціну</a><a class="btn ghost" href="#details">Роздивитись деталі</a></div>
+   <p class="note">Ціну, терміни й доставку підкаже майстриня.</p>
+  </div>
+ </div>
+</section>
+
+<section class="strip" aria-label="Коротко"><div class="track"><span>ручна робота</span><span>вінок із троянд</span><span>перлинки</span><span>руді локони</span><span>чарівна паличка</span><span>подарунок з душею</span></div></section>
+
+<section class="details" id="details">
+ <div class="wrap">
+  <h2 data-motion>Роздивіться ближче</h2>
+  <div class="grid" data-motion="stagger">
+   <div class="card"><img src="img/face.jpg" width="450" height="450" alt="Обличчя ляльки з вінком із червоних і синіх троянд" loading="lazy"><div class="t"><h3>Вінок із троянд</h3><p>Червоні й сині трояндочки з зеленими листочками, м'які вушка і намисто з червоних намистин та перлинок.</p></div></div>
+   <div class="card"><img src="img/wand.jpg" width="360" height="360" alt="Чарівна паличка-зірка з перлиною" loading="lazy"><div class="t"><h3>Чарівна паличка</h3><p>Зірка в'язана гачком, з перлиною в центрі й золотистими намистинками на кожному промені.</p></div></div>
+   <div class="card"><img src="img/dress.jpg" width="870" height="410" alt="Пишна синя сукня з малиновою облямівкою" loading="lazy" style="aspect-ratio:1/1"><div class="t"><h3>Пишна сукня</h3><p>Глибокий синій, хвилясті шари спідниці й рукави-дзвіночки з малиновою облямівкою.</p></div></div>
+  </div>
+ </div>
+</section>
+
+<section class="wide">
+ <div class="wrap split">
+  <div class="pic" data-motion><img src="img/hero.jpg" width="1100" height="1100" alt="Лялька-принцеса повністю" loading="lazy"></div>
+  <div data-motion>
+   <h2>Кожна деталь зв'язана руками</h2>
+   <p>Локони скручені з ниток спіраллю, вінок зібраний з окремих трояндочок, а намисто прикрашене справжніми намистинками.</p>
+   <p>Таку ляльку не знайдеш на полиці супермаркету.</p>
+   <div class="pills">
+    <span><i style="background:#1c2a6b"></i>синій</span>
+    <span><i style="background:#c8173a"></i>малиновий</span>
+    <span><i style="background:#a9471f"></i>мідно-рудий</span>
+    <span><i style="background:#f3ead8;border:1px solid #d9cdb8"></i>молочний</span>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="gift">
+ <div class="wrap split">
+  <img src="img/roses.jpg" width="330" height="350" alt="В'язані троянди" loading="lazy" data-motion>
+  <div data-motion>
+   <h2>Подарунок, який запам'ятають</h2>
+   <p>Що це ручна робота, видно з першого погляду. Таку ляльку ставлять на поличку на роки.</p>
+   <div class="for" data-motion="stagger">
+    <div>🎀 Доньці чи хрещениці</div>
+    <div>🕯️ У затишну дитячу</div>
+    <div>🌹 Тій, хто любить handmade</div>
+    <div>🎁 На свято без банальних подарунків</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="steps">
+ <div class="wrap">
+  <h2 data-motion>Як замовити</h2>
+  <ol data-motion="stagger">
+   <li><h3>Залиште телефон</h3><p>Ім'я та номер у формі нижче. Можна одразу написати побажання.</p></li>
+   <li><h3>Майстриня зателефонує</h3><p>Розкаже ціну, терміни й чи можна інші кольори.</p></li>
+   <li><h3>Домовитесь про доставку</h3><p>Зручним для вас способом.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="faq">
+ <div class="wrap">
+  <h2 data-motion>Питання</h2>
+  <div data-motion="stagger">
+   <details><summary>Скільки коштує лялька?</summary><p>Ціну називає майстриня. Залиште телефон у формі, і вам зателефонують.</p></details>
+   <details><summary>Можна зробити в інших кольорах?</summary><p>Напишіть у формі, яку сукню чи вінок хочете. Майстриня скаже, чи це можливо і скільки часу займе.</p></details>
+   <details><summary>Це точно ручна робота?</summary><p>Так. Лялька в'язана гачком, кожна трояндочка й локон зроблені окремо.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="order" id="order">
+ <div class="wrap" data-motion>
+  <h2>Дізнатися ціну</h2>
+  <p class="sub">Залиште ім'я та телефон. Майстриня зв'яжеться з вами.</p>
+  <form data-demo>
+   <input type="hidden" name="product" value="В'язана лялька-принцеса">
+   <label for="name">Ваше ім'я</label>
+   <input id="name" name="name" type="text" required autocomplete="name" placeholder="Наприклад, Олена">
+   <label for="phone">Телефон</label>
+   <input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+38 (0__) ___-__-__" maxlength="19">
+   <label for="wish">Побажання (необов'язково)</label>
+   <textarea id="wish" name="wish" placeholder="Наприклад, сукня рожева"></textarea>
+   <button class="btn" type="submit">Надіслати заявку</button>
+  </form>
+ </div>
+</section>
+
+<footer>Демо, зібране <a data-lid href="https://lid-crm.app/">Lid-CRM</a> за фото з Threads. Фото товару належить автору.</footer>
+<div class="sticky"><span>Лялька-принцеса</span><a class="btn" href="#order">Дізнатися ціну</a></div>
+
+<div class="demo-modal" id="demoModal" hidden>
+ <div class="demo-card" role="dialog" aria-modal="true" aria-labelledby="dmT">
+  <div class="ok">✓</div>
+  <h3 id="dmT">Це демо, заявку не надіслано</h3>
+  <p>Товар: <b id="demoItems"></b></p>
+  <p>На справжньому сайті в Lid-CRM ця заявка вже:</p>
+  <ul><li>лежала б у CRM з товаром і телефоном</li><li>прилетіла б майстрині в Telegram</li><li>ТТН Нової пошти робиться з картки замовлення</li></ul>
+  <div class="row2"><a class="go" data-lid href="https://lid-crm.app/">Хочу такий сайт</a><button class="stay" type="button" data-close>Гортати далі</button></div>
+ </div>
+</div>
+<script src="../assets/demo.js" defer></script>
+</body>
+</html>

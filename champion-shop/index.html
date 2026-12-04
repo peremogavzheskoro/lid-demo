@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CHAMPION SHOP — гліттер-гелі, обручі з квітами, брелоки</title>
+<meta name="description" content="Гліттер-гелі CHAMPION, обручі з квітами, кольорові підводки, брелоки, наліпки. Оберіть товари й залиште телефон.">
+<meta property="og:title" content="CHAMPION SHOP">
+<meta property="og:image" content="img/gel-trio.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;800&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/demo.css">
+<style>
+:root{--pink:#ff2f8a;--pink-d:#d4126b;--blush:#ffe7f0;--blush2:#fff4f8;--ink:#1a1020;--muted:#7a6a76;--gold:#f6c343;--holo:linear-gradient(110deg,#ff9ad5,#ffd36e 25%,#8ef0d4 50%,#9fb7ff 75%,#ff9ad5)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Manrope,system-ui,sans-serif;background:var(--blush2);color:var(--ink);line-height:1.55;font-size:16px;padding-bottom:76px}
+h1,h2,h3{font-family:Unbounded,system-ui,sans-serif;line-height:1.08;letter-spacing:-.01em}
+h2{font-size:30px;margin-bottom:10px}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+section{padding:64px 18px}
+.wrap{max-width:1180px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--pink);color:#fff;text-decoration:none;padding:16px 28px;border-radius:999px;border:0;font:800 16px Manrope,sans-serif;cursor:pointer;box-shadow:0 14px 30px -12px rgba(255,47,138,.8);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.dark{background:var(--ink);box-shadow:none}
+
+header.top{position:sticky;top:0;z-index:55;background:rgba(255,244,248,.88);backdrop-filter:blur(10px);border-bottom:1px solid #ffd3e4}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;padding:12px 18px}
+.logo{font:800 18px Unbounded,sans-serif;letter-spacing:.06em;text-decoration:none;display:flex;align-items:center;gap:8px}
+.logo i{width:30px;height:30px;border-radius:50%;background:var(--holo);background-size:200% 100%;animation:holo 6s linear infinite;display:inline-block}
+@keyframes holo{to{background-position:200% 0}}
+.cart-btn{position:relative;background:var(--ink);color:#fff;border-radius:999px;padding:10px 18px;font-weight:800;text-decoration:none;font-size:14px}
+.cart-btn #cartCount{position:absolute;top:-6px;right:-6px;background:var(--pink);min-width:22px;height:22px;border-radius:11px;display:grid;place-items:center;font-size:12px;padding:0 6px}
+
+.hero{position:relative;overflow:hidden;background:radial-gradient(700px 400px at 100% 0,#ffd0e5,transparent 60%),radial-gradient(600px 400px at 0 100%,#e5f1ff,transparent 60%),var(--blush);padding:40px 18px 72px}
+.hero .wrap{display:grid;gap:40px;align-items:center}
+.hero .kicker{display:inline-flex;gap:8px;align-items:center;background:#fff;border-radius:999px;padding:8px 16px;font-weight:800;font-size:13px;margin-bottom:18px;box-shadow:0 8px 20px -12px rgba(0,0,0,.25)}
+.hero h1{font-size:36px;margin-bottom:18px}
+.hero h1 .shine{background:var(--holo);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:holo 5s linear infinite}
+.hero .lead{font-size:18px;color:var(--muted);margin-bottom:26px;max-width:520px}
+.collage{position:relative;height:380px;max-width:460px;margin:0 auto;width:100%}
+.collage img{position:absolute;width:58%;border-radius:26px;border:6px solid #fff;box-shadow:0 30px 50px -25px rgba(120,20,70,.55);transition:transform .4s}
+.collage img:nth-child(1){left:0;top:10px;transform:rotate(-7deg)}
+.collage img:nth-child(2){right:0;top:0;transform:rotate(6deg)}
+.collage img:nth-child(3){left:8%;bottom:0;transform:rotate(4deg)}
+.collage img:nth-child(4){right:4%;bottom:14px;transform:rotate(-5deg)}
+.collage img:hover{transform:rotate(0) scale(1.06);z-index:3}
+
+.strip{background:var(--ink);color:#fff;padding:16px 0}
+.strip .track span{font:800 20px Unbounded,sans-serif;white-space:nowrap;display:flex;align-items:center;gap:36px;padding-right:36px}
+.strip .track span:after{content:'';width:14px;height:14px;border-radius:50%;background:var(--holo)}
+
+.nav{display:flex;gap:10px;overflow-x:auto;padding:4px 2px 14px;margin-bottom:8px;scrollbar-width:none}
+.nav a{flex:none;background:#fff;border:2px solid #ffd3e4;border-radius:999px;padding:9px 16px;font-weight:800;font-size:14px;text-decoration:none}
+.nav a:hover{border-color:var(--pink);color:var(--pink)}
+.cat{padding-top:40px}
+.cat .head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:22px}
+.cat .head p{color:var(--muted);max-width:520px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.p{background:#fff;border-radius:24px;padding:10px 10px 14px;display:flex;flex-direction:column;box-shadow:0 18px 40px -30px rgba(120,20,70,.6);transition:transform .25s}
+.p:hover{transform:translateY(-4px)}
+.ph{position:relative;border-radius:18px;overflow:hidden;aspect-ratio:1/1;background:var(--blush)}
+.ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .45s,transform .6s}
+.ph img.alt{opacity:0}
+.p:hover .ph img.alt{opacity:1}
+.p:hover .ph img{transform:scale(1.04)}
+.ph .badge{position:absolute;left:10px;top:10px;background:#fff;border-radius:999px;padding:4px 10px;font-size:11px;font-weight:800;z-index:2}
+.p h3{font:700 15px/1.25 Manrope,sans-serif;margin:12px 4px 4px}
+.p .m{font-size:13px;color:var(--muted);margin:0 4px 12px;flex:1}
+.p button{border:0;border-radius:999px;background:var(--blush);color:var(--pink-d);font:800 14px Manrope,sans-serif;padding:11px;cursor:pointer;transition:.2s}
+.p button:hover{background:var(--pink);color:#fff}
+.p button.added{background:var(--ink);color:#fff}
+.p button.added:after{content:' ✓'}
+
+.swatch{display:grid;gap:14px;grid-template-columns:1fr 1fr;margin-top:18px}
+.swatch figure{border-radius:24px;overflow:hidden;position:relative}
+.swatch figcaption{position:absolute;left:12px;bottom:12px;background:rgba(255,255,255,.92);border-radius:999px;padding:6px 12px;font-weight:800;font-size:13px}
+
+.banner{background:var(--holo);background-size:200% 100%;animation:holo 10s linear infinite;border-radius:32px;padding:36px 26px;margin-top:20px;display:grid;gap:20px;align-items:center}
+.banner h3{font-size:24px}
+.banner img{border-radius:22px;border:5px solid #fff}
+
+.how{background:var(--ink);color:#fff}
+.how h2{color:#fff;margin-bottom:28px}
+.how ol{list-style:none;display:grid;gap:16px;counter-reset:s}
+.how li{background:rgba(255,255,255,.06);border-radius:24px;padding:22px 22px 22px 80px;position:relative}
+.how li:before{counter-increment:s;content:counter(s);position:absolute;left:20px;top:20px;width:42px;height:42px;border-radius:50%;background:var(--holo);color:var(--ink);display:grid;place-items:center;font:800 18px Unbounded,sans-serif}
+.how h3{font-size:17px;margin-bottom:4px}
+.how p{color:#cdbfcb}
+
+.order{background:radial-gradient(700px 360px at 50% 0,#ffd6e8,transparent 70%),var(--blush2)}
+.order .wrap{max-width:580px}
+.order h2{text-align:center}
+.order .sub{text-align:center;color:var(--muted)}
+form{background:#fff;padding:26px 22px;border-radius:30px;margin-top:22px;box-shadow:0 30px 70px -40px rgba(120,20,70,.7)}
+.cart-box{background:var(--blush2);border-radius:20px;padding:14px 16px;margin-bottom:20px}
+.cart-box b.t{display:block;font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--pink-d);margin-bottom:6px}
+label{display:block;font-weight:800;font-size:14px;margin-bottom:8px}
+input{width:100%;padding:15px 18px;border:2px solid #ffd3e4;border-radius:16px;font:16px Manrope,sans-serif;margin-bottom:18px;background:var(--blush2);color:var(--ink)}
+input:focus{outline:none;border-color:var(--pink)}
+form .btn{width:100%}
+footer{background:var(--ink);color:#bba9b6;padding:36px 18px;text-align:center;font-size:14px}
+footer a{color:#fff}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(255,244,248,.95);backdrop-filter:blur(8px);padding:12px 16px;border-top:1px solid #ffd3e4;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sticky span{font:800 14px Unbounded,sans-serif}
+.sticky .btn{padding:12px 22px;font-size:15px}
+@media(min-width:760px){
+ section{padding:96px 28px}
+ h2{font-size:42px}
+ .hero{padding:64px 28px 110px}
+ .hero .wrap{grid-template-columns:1.1fr .9fr;gap:64px}
+ .hero h1{font-size:58px}
+ .collage{height:460px}
+ .grid{grid-template-columns:repeat(4,1fr);gap:18px}
+ .swatch{grid-template-columns:repeat(2,minmax(0,320px))}
+ .banner{grid-template-columns:1.3fr 1fr;padding:44px}
+ .banner h3{font-size:32px}
+ .how ol{grid-template-columns:repeat(3,1fr)}
+ .sticky{display:none}
+ body{padding-bottom:0}
+}
+</style>
+</head>
+<body data-site="champion-shop">
+<div class="demo-ribbon">Демо-сайт від Lid-CRM за фото з Threads (@champion_shop_ua). Форма нікуди не надсилає дані. <a data-lid href="https://lid-crm.app/">Хочу такий сайт →</a></div>
+
+<header class="top"><div class="wrap"><a class="logo" href="#"><i></i>CHAMPION</a><a class="cart-btn" href="#order">Кошик<span id="cartCount" hidden>0</span></a></div></header>
+
+<section class="hero">
+ <div class="wrap">
+  <div data-motion>
+   <span class="kicker">✨ CHAMPION SHOP</span>
+   <h1>Блиск, квіти й дрібнички для <span class="shine">яскравого образу</span></h1>
+   <p class="lead">Гліттер-гелі CHAMPION у десятку кольорів, обручі з квітами, кольорові підводки, брелоки й наліпки. Додайте в кошик, що сподобалось, і залиште телефон.</p>
+   <a class="btn" href="#catalog">Дивитись каталог</a>
+  </div>
+  <div class="collage" data-motion>
+   <img src="img/gel-trio.jpg" width="640" height="640" alt="Гліттер-гелі CHAMPION: срібний, чорний, золотий">
+   <img src="img/band-orange-2.jpg" width="640" height="640" alt="Обруч з помаранчевими квітами">
+   <img src="img/swatch-teal.jpg" width="640" height="640" alt="Бірюзовий гліттер на шкірі" loading="lazy">
+   <img src="img/duck-3.jpg" width="640" height="640" alt="Брелоки-качечки" loading="lazy">
+  </div>
+ </div>
+</section>
+
+<section class="strip" aria-label="Що є в магазині"><div class="track"><span>гліттер-гелі</span><span>обручі з квітами</span><span>кольорові підводки</span><span>брелоки</span><span>наліпки</span><span>мішечки</span></div></section>
+
+<section id="catalog" style="padding-bottom:20px">
+ <div class="wrap">
+  <nav class="nav" aria-label="Категорії"><a href="#glitter">✨ Гліттер-гелі</a><a href="#bands">🌸 Обручі</a><a href="#makeup">🖌️ Підводки</a><a href="#hair">💇 Щітки</a><a href="#keys">🐸 Брелоки</a><a href="#more">🎁 Наліпки й мішечки</a></nav>
+
+  <div class="cat" id="glitter">
+   <div class="head" data-motion><div><h2>Гліттер-гелі CHAMPION</h2><p>Блискітки в зручній тубі. Оберіть кольори, менеджер підкаже ціну й наявність.</p></div></div>
+   <div class="grid" data-motion="stagger">
+    <article class="p"><div class="ph"><span class="badge">набір</span><img src="img/gel-trio.jpg" alt="Срібний, чорний і золотий гліттер-гель" loading="lazy"></div><h3>Срібло · чорний · золото</h3><p class="m">Три тюбики голографічних блискіток</p><button data-add="Гліттер-гель: срібло, чорний, золото">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/gel-gold.jpg" alt="Золотий гліттер-гель" loading="lazy"></div><h3>Золотий</h3><p class="m">Тепле золото з дрібним блиском</p><button data-add="Гліттер-гель золотий">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/gel-silver.jpg" alt="Срібний гліттер-гель" loading="lazy"></div><h3>Срібний</h3><p class="m">Холодне срібло</p><button data-add="Гліттер-гель срібний">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/gel-red.jpg" alt="Червоний гліттер-гель" loading="lazy"></div><h3>Червоний</h3><p class="m">Яскраво-червоні блискітки</p><button data-add="Гліттер-гель червоний">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/gel-violet.jpg" alt="Фіолетовий гліттер-гель" loading="lazy"><img class="alt" src="img/swatch-berry.jpg" alt="" loading="lazy"></div><h3>Фіолетовий</h3><p class="m">Фіолет з голографічним переливом</p><button data-add="Гліттер-гель фіолетовий">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/gel-bronze.jpg" alt="Бронзовий гліттер-гель" loading="lazy"></div><h3>Бронзовий</h3><p class="m">Бронза з великими блискітками</p><button data-add="Гліттер-гель бронзовий">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/gel-azure.jpg" alt="Блакитний гліттер-гель" loading="lazy"><img class="alt" src="img/swatch-teal.jpg" alt="" loading="lazy"></div><h3>Блакитний</h3><p class="m">Небесно-блакитний блиск</p><button data-add="Гліттер-гель блакитний">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/gel-amber.jpg" alt="Бурштиновий гліттер-гель" loading="lazy"></div><h3>Бурштиновий</h3><p class="m">Медово-помаранчеве золото</p><button data-add="Гліттер-гель бурштиновий">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/gel-lime.jpg" alt="Салатовий і зелений гліттер-гель" loading="lazy"></div><h3>Салатовий і зелений</h3><p class="m">Соковиті зелені відтінки</p><button data-add="Гліттер-гель салатовий/зелений">Додати</button></article>
+    <article class="p"><div class="ph"><span class="badge">набір</span><img src="img/gel-ygb.jpg" alt="Синій, жовтий і зелений гліттер-гель" loading="lazy"></div><h3>Синій · жовтий · зелений</h3><p class="m">Три яскраві кольори</p><button data-add="Гліттер-гель: синій, жовтий, зелений">Додати</button></article>
+    <article class="p"><div class="ph"><span class="badge">набір</span><img src="img/gel-blue.jpg" alt="Блакитний, бірюзовий і синій гліттер-гель" loading="lazy"></div><h3>Блакитний · бірюза · синій</h3><p class="m">Морська палітра</p><button data-add="Гліттер-гель: блакитний, бірюза, синій">Додати</button></article>
+   </div>
+   <div class="swatch" data-motion="stagger">
+    <figure><img src="img/swatch-berry.jpg" alt="Ягідний гліттер на руці" loading="lazy"><figcaption>Так лягає на шкіру</figcaption></figure>
+    <figure><img src="img/swatch-teal.jpg" alt="Бірюзовий гліттер на руці" loading="lazy"><figcaption>Великі й дрібні блискітки</figcaption></figure>
+   </div>
+  </div>
+
+  <div class="cat" id="bands">
+   <div class="head" data-motion><div><h2>Обручі з квітами</h2><p>Пухнасті квіточки з камінцями в серединці. Наведіть на фото, щоб побачити з іншого боку.</p></div></div>
+   <div class="grid" data-motion="stagger">
+    <article class="p"><div class="ph"><img src="img/band-pink.jpg" alt="Обруч з рожевими квітами" loading="lazy"><img class="alt" src="img/band-pink-2.jpg" alt="" loading="lazy"></div><h3>Рожевий</h3><p class="m">Ніжно-рожеві квіти й велика квітка-брошка</p><button data-add="Обруч рожевий">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/band-orange-2.jpg" alt="Обруч з помаранчевими квітами" loading="lazy"><img class="alt" src="img/band-orange.jpg" alt="" loading="lazy"></div><h3>Помаранчевий</h3><p class="m">Жовто-помаранчеві квіти</p><button data-add="Обруч помаранчевий">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/band-daisy-2.jpg" alt="Обруч з ромашками" loading="lazy"></div><h3>Ромашки</h3><p class="m">Білі ромашки з жовтою серединкою</p><button data-add="Обруч ромашки">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/band-blue.jpg" alt="Обруч з блакитними квітами" loading="lazy"><img class="alt" src="img/band-blue-2.jpg" alt="" loading="lazy"></div><h3>Блакитний</h3><p class="m">Блакитні квіти на синьому</p><button data-add="Обруч блакитний">Додати</button></article>
+   </div>
+   <div class="banner" data-motion>
+    <div><h3>Усі чотири кольори</h3><p style="margin:10px 0 18px">Рожевий, помаранчевий, ромашки й блакитний. Можна взяти кілька під різні образи.</p><button class="btn dark" data-add="Обручі: всі 4 кольори">Додати всі чотири</button></div>
+    <img src="img/bands-all.jpg" alt="Чотири обручі з квітами на підставці" loading="lazy">
+   </div>
+  </div>
+
+  <div class="cat" id="makeup">
+   <div class="head" data-motion><div><h2>Кольорові підводки</h2><p>Для яскравих стрілок і малюнків.</p></div></div>
+   <div class="grid" data-motion="stagger">
+    <article class="p"><div class="ph"><img src="img/pens.jpg" alt="Набір кольорових підводок" loading="lazy"><img class="alt" src="img/pens-swatch.jpg" alt="" loading="lazy"></div><h3>Набір кольорових підводок</h3><p class="m">Веселка кольорів, наведіть, щоб побачити на шкірі</p><button data-add="Набір кольорових підводок">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/liners.jpg" alt="Підводки в рожево-золотому корпусі" loading="lazy"></div><h3>Підводки-маркери</h3><p class="m">Чорна, біла, червона й синя</p><button data-add="Підводки-маркери">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/lash-glue.jpg" alt="Клей для вій" loading="lazy"></div><h3>Клей для вій</h3><p class="m">Для накладних вій</p><button data-add="Клей для вій">Додати</button></article>
+   </div>
+  </div>
+
+  <div class="cat" id="hair">
+   <div class="head" data-motion><div><h2>Щітки для зачіски</h2><p>Щоб волосся лягло гладко.</p></div></div>
+   <div class="grid" data-motion="stagger">
+    <article class="p"><div class="ph"><img src="img/brushes.jpg" alt="Рожеві щітки для волосся в стакані" loading="lazy"><img class="alt" src="img/brush-hair.jpg" alt="" loading="lazy"></div><h3>Щітка для гладкої зачіски</h3><p class="m">Рожева, з частим ворсом</p><button data-add="Щітка для зачіски">Додати</button></article>
+   </div>
+  </div>
+
+  <div class="cat" id="keys">
+   <div class="head" data-motion><div><h2>Брелоки</h2><p>Смішні фігурки на кільці для ключів.</p></div></div>
+   <div class="grid" data-motion="stagger">
+    <article class="p"><div class="ph"><img src="img/frog-1.jpg" alt="Брелок-жабка" loading="lazy"><img class="alt" src="img/frog-3.jpg" alt="" loading="lazy"></div><h3>Жабка</h3><p class="m">Зелена жабка в кубику</p><button data-add="Брелок жабка">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/duck-1.jpg" alt="Брелок-качечка" loading="lazy"><img class="alt" src="img/duck-3.jpg" alt="" loading="lazy"></div><h3>Качечка</h3><p class="m">Жовта качечка в кубику</p><button data-add="Брелок качечка">Додати</button></article>
+   </div>
+  </div>
+
+  <div class="cat" id="more">
+   <div class="head" data-motion><div><h2>Наліпки й мішечки</h2><p>Дрібниці, які приємно додати до замовлення.</p></div></div>
+   <div class="grid" data-motion="stagger">
+    <article class="p"><div class="ph"><img src="img/stickers.jpg" alt="Наліпки з силуетами гімнасток" loading="lazy"><img class="alt" src="img/stickers-2.jpg" alt="" loading="lazy"></div><h3>Наліпки з гімнастками</h3><p class="m">Кругленькі, з силуетами на тлі заходу сонця</p><button data-add="Наліпки з гімнастками">Додати</button></article>
+    <article class="p"><div class="ph"><img src="img/pouch.jpg" alt="Льняні мішечки двох розмірів" loading="lazy"></div><h3>Мішечки з принтом</h3><p class="m">Великий 9×14 см і малий 8×11 см</p><button data-add="Мішечок з принтом">Додати</button></article>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="how">
+ <div class="wrap">
+  <h2 data-motion>Як замовити</h2>
+  <ol data-motion="stagger">
+   <li><h3>Додайте в кошик</h3><p>Натисніть «Додати» біля всього, що сподобалось.</p></li>
+   <li><h3>Залиште телефон</h3><p>Ім'я та номер у формі нижче.</p></li>
+   <li><h3>Менеджер зателефонує</h3><p>Підкаже ціну, наявність і доставку.</p></li>
+  </ol>
+ </div>
+</section>
+
+<section class="order" id="order">
+ <div class="wrap" data-motion>
+  <h2>Ваше замовлення</h2>
+  <p class="sub">Перевірте кошик і залиште телефон.</p>
+  <form data-demo>
+   <div class="cart-box"><b class="t">Кошик</b><div id="cartList"></div></div>
+   <label for="name">Ваше ім'я</label>
+   <input id="name" name="name" type="text" required autocomplete="name" placeholder="Наприклад, Олена">
+   <label for="phone">Телефон</label>
+   <input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+38 (0__) ___-__-__" maxlength="19">
+   <button class="btn" type="submit">Оформити замовлення</button>
+  </form>
+ </div>
+</section>
+
+<footer>Демо, зібране <a data-lid href="https://lid-crm.app/">Lid-CRM</a> за фото з Threads. Фото й назва належать CHAMPION SHOP.</footer>
+<div class="sticky"><span>CHAMPION</span><a class="btn" href="#order">До кошика</a></div>
+
+<div class="demo-modal" id="demoModal" hidden>
+ <div class="demo-card" role="dialog" aria-modal="true" aria-labelledby="dmT">
+  <div class="ok">✓</div>
+  <h3 id="dmT">Це демо, заявку не надіслано</h3>
+  <p>У кошику: <b id="demoItems"></b></p>
+  <p>На справжньому сайті в Lid-CRM це замовлення вже:</p>
+  <ul><li>лежало б у CRM з усіма товарами й телефоном</li><li>прилетіло б у Telegram</li><li>ТТН Нової пошти робиться з картки замовлення</li></ul>
+  <div class="row2"><a class="go" data-lid href="https://lid-crm.app/">Хочу такий сайт</a><button class="stay" type="button" data-close>Гортати далі</button></div>
+ </div>
+</div>
+<script src="../assets/demo.js" defer></script>
+</body>
+</html>
