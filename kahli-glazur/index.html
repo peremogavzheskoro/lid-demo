@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Глазуровані рельєфні кахлі · чотири кольори глазурі</title>
+<meta name="description" content="Рельєфні кахлі з блискучою глазур'ю: чорно-біла, смарагдова, бордова й шоколадна колекції. Кутові й плоскі кахлі, карниз, цоколь і кругла деталь.">
+<meta property="og:title" content="Глазуровані рельєфні кахлі">
+<meta property="og:image" content="img/emerald.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Forum&family=Commissioner:wght@400;500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/demo.css">
+<style>
+:root{--plaster:#f2eee7;--plaster-2:#e7e1d6;--char:#1f1d1c;--grey:#6d6863;--glaze:#1f6b55;--glaze-soft:#d6ebe3;--wood:#b9824a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Commissioner,system-ui,sans-serif;background:var(--plaster);color:var(--char);line-height:1.6;font-size:16px;padding-bottom:78px;transition:background-color .6s}
+h1,h2,h3{font-family:Forum,Georgia,serif;font-weight:400;line-height:1.02;letter-spacing:.01em}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.grout{background-image:linear-gradient(var(--plaster-2) 1px,transparent 1px),linear-gradient(90deg,var(--plaster-2) 1px,transparent 1px);background-size:72px 72px}
+.eyebrow{font:700 12px Commissioner,sans-serif;letter-spacing:.24em;text-transform:uppercase;color:var(--grey)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--char);color:#fff;text-decoration:none;padding:16px 26px;border:0;border-radius:2px;font:700 15px Commissioner,sans-serif;letter-spacing:.04em;cursor:pointer;transition:background .3s,transform .2s}
+.btn:hover{transform:translateY(-2px);background:var(--glaze)}
+.btn.line{background:transparent;color:var(--char);box-shadow:inset 0 0 0 1.5px var(--char)}
+.btn.line:hover{background:var(--char);color:#fff}
+
+/* top bar */
+.bar{display:flex;align-items:center;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--plaster-2);background:rgba(242,238,231,.9);position:sticky;top:0;z-index:40;backdrop-filter:blur(8px)}
+.bar b{font:400 22px Forum,serif;letter-spacing:.06em}
+.bar a.req{position:relative;font-weight:700;font-size:14px;color:var(--char);text-decoration:none;display:flex;align-items:center;gap:8px}
+.bar #cartCount{background:var(--glaze);color:#fff;border-radius:999px;font-size:12px;min-width:22px;height:22px;display:grid;place-items:center;padding:0 6px;transition:background .6s}
+
+/* hero: glaze switcher */
+.hero{padding:34px 0 64px}
+.hero .grid{display:grid;gap:30px;align-items:center}
+.hero h1{font-size:52px;margin:12px 0 16px}
+.hero h1 em{font-style:normal;color:var(--glaze);transition:color .6s}
+.hero .lead{color:var(--grey);font-size:18px;max-width:470px;margin-bottom:26px}
+.swatches{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:10px}
+.sw{width:58px;height:58px;border-radius:50%;border:0;cursor:pointer;position:relative;box-shadow:inset -6px -8px 14px rgba(0,0,0,.35),inset 6px 6px 10px rgba(255,255,255,.55),0 8px 18px -8px rgba(0,0,0,.5);transition:transform .2s}
+.sw:hover{transform:translateY(-3px)}
+.sw.on:after{content:'';position:absolute;inset:-7px;border-radius:50%;border:2px solid var(--char)}
+.sw-name{font:400 26px Forum,serif;min-height:34px;margin-bottom:26px}
+.stage{position:relative;aspect-ratio:1/1;max-width:540px;width:100%;margin:0 auto;border-radius:4px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -40px rgba(0,0,0,.45)}
+.stage img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transform:scale(1.03);transition:opacity .7s,transform 1.2s}
+.stage img.on{opacity:1;transform:none}
+.stage .cap{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.92);padding:8px 14px;font:700 13px Commissioner,sans-serif;letter-spacing:.06em;border-radius:2px}
+
+/* collections */
+.cols{padding:80px 0}
+.cols h2,.parts h2,.relief h2,.how h2,.ask h2{font-size:44px;margin:10px 0 30px}
+.cgrid{display:grid;gap:20px}
+.col{background:#fff;border-radius:4px;overflow:hidden;display:grid;grid-template-rows:auto 1fr;box-shadow:0 1px 0 var(--plaster-2)}
+.col .ph{position:relative;aspect-ratio:4/3;overflow:hidden}
+.col .ph img{width:100%;height:100%;object-fit:cover;transition:opacity .5s,transform .8s}
+.col .ph img.zoom{position:absolute;inset:0;opacity:0}
+.col:hover .ph img.zoom{opacity:1}
+.col:hover .ph img:first-child{transform:scale(1.04)}
+.col .t{padding:20px 22px 22px;display:flex;flex-direction:column;gap:6px}
+.col .t span{display:flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--grey)}
+.col .t span i{width:14px;height:14px;border-radius:50%}
+.col h3{font-size:30px}
+.col p{color:var(--grey);font-size:15px;flex:1}
+.col button{margin-top:12px;align-self:flex-start;background:transparent;border:1.5px solid var(--char);padding:11px 18px;border-radius:2px;font:700 14px Commissioner,sans-serif;cursor:pointer;transition:.25s}
+.col button.added{background:var(--char);color:#fff}
+.col button.added:after{content:' ✓'}
+
+/* parts of the set */
+.parts{padding:80px 0;background:var(--char);color:#f2eee7}
+.parts .eyebrow{color:#a9a29a}
+.parts .grid{display:grid;gap:34px;align-items:center}
+.parts .big{max-width:420px;margin:0 auto;width:100%;border-radius:4px;overflow:hidden}
+.plist{list-style:none;border-top:1px solid #3a3634}
+.plist li{display:grid;grid-template-columns:64px 1fr;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid #3a3634}
+.plist li img,.plist li .ic{width:64px;height:64px;object-fit:cover;border-radius:2px}
+.plist li .ic{display:grid;place-items:center;border:1px solid #4a4542;font:400 28px Forum,serif;color:#d9d2c8}
+.plist h3{font-size:24px}
+.plist p{color:#a9a29a;font-size:14px}
+
+/* relief close-ups */
+.relief{padding:80px 0}
+.rrow{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.rrow figure{position:relative;overflow:hidden;border-radius:4px;aspect-ratio:1}
+.rrow img{width:100%;height:100%;object-fit:cover;transition:transform 1s}
+.rrow figure:hover img{transform:scale(1.12)}
+.rrow figcaption{position:absolute;left:0;right:0;bottom:0;padding:26px 14px 12px;background:linear-gradient(transparent,rgba(0,0,0,.65));color:#fff;font:400 20px Forum,serif}
+
+/* how */
+.how{padding:80px 0;background:var(--plaster-2)}
+.tiles{display:grid;gap:14px;counter-reset:t}
+.tile{background:var(--plaster);padding:26px 24px;border-radius:2px;box-shadow:inset 0 0 0 8px #fff,inset 0 0 0 9px var(--plaster-2);position:relative}
+.tile:before{counter-increment:t;content:'0' counter(t);display:block;font:400 44px Forum,serif;color:var(--glaze);transition:color .6s;margin-bottom:6px}
+.tile h3{font-size:26px}
+.tile p{color:var(--grey)}
+.faq{margin-top:46px;border-top:1.5px solid var(--char)}
+.faq div{display:grid;gap:4px;padding:18px 0;border-bottom:1px solid #cfc7ba}
+.faq b{font:400 22px Forum,serif}
+.faq span{color:var(--grey)}
+
+/* request form */
+.ask{padding:80px 0 96px}
+.ask .box{max-width:640px;margin:0 auto;background:#fff;padding:30px 24px 32px;border-radius:4px;box-shadow:0 40px 80px -50px rgba(0,0,0,.5)}
+.ask h2{margin-top:6px;margin-bottom:8px}
+.ask .sub{color:var(--grey);margin-bottom:20px}
+.picked{background:var(--plaster);padding:12px 16px;border-radius:2px;margin-bottom:22px}
+.picked b{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--grey);margin-bottom:4px}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:7px}
+input,textarea{width:100%;padding:15px 16px;border:1.5px solid #d8d1c5;border-radius:2px;font:16px Commissioner,sans-serif;margin-bottom:20px;background:#fff;color:var(--char)}
+textarea{min-height:84px;resize:vertical}
+input:focus,textarea:focus{outline:none;border-color:var(--char)}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.chips label{margin:0;font-weight:600;cursor:pointer}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;padding:10px 16px;border:1.5px solid #d8d1c5;border-radius:999px;font-size:14px;transition:.2s}
+.chips input:checked+span{background:var(--char);border-color:var(--char);color:#fff}
+.chips input:focus-visible+span{outline:2px solid var(--glaze)}
+form .btn{width:100%}
+
+footer{padding:34px 20px;text-align:center;font-size:14px;color:var(--grey);border-top:1px solid var(--plaster-2)}
+footer a{color:var(--char)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(242,238,231,.96);backdrop-filter:blur(8px);padding:12px 16px;border-top:1px solid var(--plaster-2);display:flex;align-items:center;justify-content:space-between;gap:14px}
+.sticky span{font:400 22px Forum,serif}
+.sticky .btn{padding:12px 20px}
+
+@media(min-width:860px){
+ .wrap{padding:0 32px}
+ .bar{padding:18px 32px}
+ .hero{padding:56px 0 100px}
+ .hero .grid{grid-template-columns:1fr 1fr;gap:70px}
+ .hero h1{font-size:80px}
+ .cols h2,.parts h2,.relief h2,.how h2,.ask h2{font-size:60px}
+ .cgrid{grid-template-columns:1fr 1fr;gap:26px}
+ .parts .grid{grid-template-columns:.9fr 1.1fr;gap:80px}
+ .rrow{grid-template-columns:repeat(4,1fr);gap:16px}
+ .tiles{grid-template-columns:repeat(3,1fr)}
+ .faq div{grid-template-columns:1fr 1.4fr;gap:30px}
+ .sticky{display:none}
+ body{padding-bottom:0}
+}
+</style>
+</head>
+<body data-site="kahli-glazur" class="grout">
+<div class="demo-ribbon">Демо-сайт від Lid-CRM за фото з Threads (@suhobokaa). Форма нікуди не надсилає дані. <a data-lid href="https://lid-crm.app/">Хочу такий сайт →</a></div>
+<div class="bar"><b>КАХЛІ</b><a class="req" href="#ask">Запит <span id="cartCount" hidden>0</span></a></div>
+
+<header class="hero">
+ <div class="wrap grid">
+  <div data-motion>
+   <span class="eyebrow">рельєф · блискуча глазур</span>
+   <h1>Кахлі в <em>чотирьох</em> глазурях</h1>
+   <p class="lead">Кутові й плоскі кахлі, карниз, цоколь і кругла деталь в одному стилі. Оберіть колір глазурі й подивіться, як виглядає набір.</p>
+   <div class="swatches" role="group" aria-label="Колір глазурі">
+    <button class="sw on" type="button" data-g="emerald" aria-label="Смарагдова" style="background:radial-gradient(circle at 35% 30%,#bfe6d6,#1f6b55 55%,#0f3a2e)"></button>
+    <button class="sw" type="button" data-g="black" aria-label="Чорно-біла" style="background:radial-gradient(circle at 35% 30%,#f4f4f6,#9ea0a8 40%,#151517 70%)"></button>
+    <button class="sw" type="button" data-g="bordo" aria-label="Бордова" style="background:radial-gradient(circle at 35% 30%,#f4cfd6,#9b3b4c 50%,#4b121d)"></button>
+    <button class="sw" type="button" data-g="choco" aria-label="Шоколадна" style="background:radial-gradient(circle at 35% 30%,#f4e6d0,#a37547 50%,#3a2414)"></button>
+   </div>
+   <div class="sw-name" id="swName">Смарагдова</div>
+   <div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="#ask">Дізнатися ціну</a><a class="btn line" href="#cols">Усі колекції</a></div>
+  </div>
+  <div class="stage" data-motion>
+   <img class="on" data-g="emerald" src="img/s-emerald.jpg" width="900" height="900" alt="Смарагдові кутова й плоска кахлі з квіткою">
+   <img data-g="black" src="img/s-black.jpg" width="900" height="900" alt="Чорно-білий набір кахлів" loading="lazy">
+   <img data-g="bordo" src="img/s-bordo.jpg" width="900" height="900" alt="Бордові кахлі з лілією" loading="lazy">
+   <img data-g="choco" src="img/s-choco.jpg" width="900" height="900" alt="Шоколадний набір кахлів" loading="lazy">
+   <span class="cap" id="stageCap">квітка-розетка</span>
+  </div>
+ </div>
+</header>
+
+<section class="cols" id="cols">
+ <div class="wrap">
+  <span class="eyebrow">колекції</span>
+  <h2 data-motion>Один рельєф, різний настрій</h2>
+  <div class="cgrid" data-motion="stagger">
+   <article class="col"><div class="ph"><img src="img/black.jpg" width="900" height="1200" alt="Чорно-білий набір" loading="lazy" style="object-position:50% 40%"><img class="zoom" src="img/d-capitone.jpg" width="600" height="600" alt="" loading="lazy"></div>
+    <div class="t"><span><i style="background:#151517"></i>чорно-біла</span><h3>Стьобаний візерунок</h3><p>Білий рельєф «під капітоне» з чорними ґудзиками й завитками, чорна рамка по краю. На кутовій кахлі лілія.</p><button type="button" data-add="Чорно-біла колекція">Додати до запиту</button></div></article>
+   <article class="col"><div class="ph"><img src="img/emerald.jpg" width="1000" height="649" alt="Смарагдовий набір" loading="lazy"><img class="zoom" src="img/d-flower.jpg" width="600" height="600" alt="" loading="lazy"></div>
+    <div class="t"><span><i style="background:#1f6b55"></i>смарагдова</span><h3>Квітка-розетка</h3><p>Світла м'ятна середина з об'ємною квіткою, по краях густий смарагд. На кутовій кахлі кручена колона.</p><button type="button" data-add="Смарагдова колекція">Додати до запиту</button></div></article>
+   <article class="col"><div class="ph"><img src="img/bordo.jpg" width="1000" height="551" alt="Бордовий набір" loading="lazy"><img class="zoom" src="img/d-lily.jpg" width="600" height="673" alt="" loading="lazy"></div>
+    <div class="t"><span><i style="background:#8c2f40"></i>бордова</span><h3>Лілія</h3><p>Ніжно-рожевий стьобаний рельєф, що темнішає до бордо по краях. Велика лілія на кутовій кахлі.</p><button type="button" data-add="Бордова колекція">Додати до запиту</button></div></article>
+   <article class="col"><div class="ph"><img src="img/choco.jpg" width="900" height="1200" alt="Шоколадний набір" loading="lazy" style="object-position:50% 45%"><img class="zoom" src="img/d-feather.jpg" width="600" height="600" alt="" loading="lazy"></div>
+    <div class="t"><span><i style="background:#5a3a20"></i>шоколадна</span><h3>Листя й сітка</h3><p>Кремові завитки листя на сітчастому фоні, темний шоколад по краях, як підпалена глазур.</p><button type="button" data-add="Шоколадна колекція">Додати до запиту</button></div></article>
+  </div>
+ </div>
+</section>
+
+<section class="parts">
+ <div class="wrap grid">
+  <div class="big" data-motion><img src="img/choco.jpg" width="900" height="1200" alt="Набір кахлів: карниз, кутова й плоска кахлі, цоколь, кругла деталь" loading="lazy"></div>
+  <div data-motion>
+   <span class="eyebrow">що входить у ряд</span>
+   <h2>Деталі одного стилю</h2>
+   <ul class="plist">
+    <li><span class="ic">⌒</span><div><h3>Карниз</h3><p>Верхня деталь з рельєфною сіткою.</p></div></li>
+    <li><img src="img/d-lily.jpg" width="600" height="673" alt="" loading="lazy"><div><h3>Кутова кахля</h3><p>Дві площини під кутом, з лілією, колоною чи листям.</p></div></li>
+    <li><img src="img/d-capitone.jpg" width="600" height="600" alt="" loading="lazy"><div><h3>Плоска кахля</h3><p>Квадратна, з рамкою по краю.</p></div></li>
+    <li><img src="img/d-round.jpg" width="500" height="640" alt="" loading="lazy" style="object-position:50% 30%"><div><h3>Кругла деталь</h3><p>Кільцевий рельєф у тій самій глазурі.</p></div></li>
+    <li><span class="ic">▭</span><div><h3>Цоколь</h3><p>Світла основа внизу ряду.</p></div></li>
+   </ul>
+  </div>
+ </div>
+</section>
+
+<section class="relief">
+ <div class="wrap">
+  <span class="eyebrow">зблизька</span>
+  <h2 data-motion>Рельєф, який ловить світло</h2>
+  <div class="rrow" data-motion="stagger">
+   <figure><img src="img/d-flower.jpg" width="600" height="600" alt="Смарагдова квітка" loading="lazy"><figcaption>Квітка</figcaption></figure>
+   <figure><img src="img/d-capitone.jpg" width="600" height="600" alt="Чорно-білий стьобаний візерунок" loading="lazy"><figcaption>Капітоне</figcaption></figure>
+   <figure><img src="img/d-lily.jpg" width="600" height="673" alt="Бордова лілія" loading="lazy"><figcaption>Лілія</figcaption></figure>
+   <figure><img src="img/d-feather.jpg" width="600" height="600" alt="Шоколадне листя" loading="lazy"><figcaption>Листя</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="how">
+ <div class="wrap">
+  <span class="eyebrow">як замовити</span>
+  <h2 data-motion>Від запиту до кахлів</h2>
+  <div class="tiles" data-motion="stagger">
+   <div class="tile"><h3>Оберіть колекцію</h3><p>Додайте до запиту одну чи кілька глазурей. Можна й нічого не обирати.</p></div>
+   <div class="tile"><h3>Залиште телефон</h3><p>Напишіть, що облицьовуєте, і розміри, якщо знаєте.</p></div>
+   <div class="tile"><h3>Отримайте розрахунок</h3><p>Вам зателефонують, підкажуть ціну, наявність і доставку.</p></div>
+  </div>
+  <div class="faq" data-motion>
+   <div><b>Скільки коштує?</b><span>Ціна залежить від колекції та кількості деталей. Залиште запит, і вам порахують.</span></div>
+   <div><b>Чи є інші кольори?</b><span>На фото чотири глазурі. Про інші запитайте в коментарі до запиту.</span></div>
+   <div><b>Можна взяти лише кілька кахлів?</b><span>Напишіть, скільки й яких деталей потрібно, вам підкажуть.</span></div>
+  </div>
+ </div>
+</section>
+
+<section class="ask" id="ask">
+ <div class="wrap">
+  <div class="box" data-motion>
+   <span class="eyebrow">запит на розрахунок</span>
+   <h2>Дізнатися ціну</h2>
+   <p class="sub">Залиште телефон, вам зателефонують і порахують.</p>
+   <div class="picked"><b>Обрані колекції</b><div id="cartList"></div></div>
+   <form data-demo>
+    <input type="hidden" name="product" value="Глазуровані кахлі">
+    <label>Що облицьовуєте?</label>
+    <div class="chips">
+     <label><input type="radio" name="what" value="піч" checked><span>Піч</span></label>
+     <label><input type="radio" name="what" value="камін"><span>Камін</span></label>
+     <label><input type="radio" name="what" value="інше"><span>Інше</span></label>
+    </div>
+    <label for="name">Ваше ім'я</label>
+    <input id="name" name="name" type="text" required autocomplete="name" placeholder="Наприклад, Андрій">
+    <label for="phone">Телефон</label>
+    <input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+38 (0__) ___-__-__" maxlength="19">
+    <label for="wish">Коментар (необов'язково)</label>
+    <textarea id="wish" name="wish" placeholder="Наприклад, потрібно 20 плоских і 6 кутових"></textarea>
+    <button class="btn" type="submit">Надіслати запит</button>
+   </form>
+  </div>
+ </div>
+</section>
+
+<footer>Демо, зібране <a data-lid href="https://lid-crm.app/">Lid-CRM</a> за фото з Threads. Фото товару належить автору.</footer>
+<div class="sticky"><span>Кахлі</span><a class="btn" href="#ask">Дізнатися ціну</a></div>
+
+<div class="demo-modal" id="demoModal" hidden>
+ <div class="demo-card" role="dialog" aria-modal="true" aria-labelledby="dmT">
+  <div class="ok">✓</div>
+  <h3 id="dmT">Це демо, запит не надіслано</h3>
+  <p>Запит: <b id="demoItems"></b></p>
+  <p>На справжньому сайті в Lid-CRM цей запит уже:</p>
+  <ul><li>лежав би в CRM з колекціями, телефоном і коментарем</li><li>ТТН Нової пошти робилась би прямо з картки замовлення</li><li>а продавець отримав би ще й сповіщення в Telegram</li></ul>
+  <div class="row2"><a class="go" data-lid href="https://lid-crm.app/">Хочу такий сайт</a><button class="stay" type="button" data-close>Гортати далі</button></div>
+ </div>
+</div>
+<script src="../assets/demo.js" defer></script>
+<script>
+// Glaze switcher: the swatch changes the photo, its caption, the accent colour of the page.
+(function () {
+    const G = {
+        emerald: { name: 'Смарагдова', cap: 'квітка-розетка', c: '#1f6b55' },
+        black: { name: 'Чорно-біла', cap: 'стьобаний візерунок', c: '#2b2b30' },
+        bordo: { name: 'Бордова', cap: 'лілія', c: '#8c2f40' },
+        choco: { name: 'Шоколадна', cap: 'листя й сітка', c: '#6b4426' },
+    };
+    const imgs = document.querySelectorAll('.stage img');
+    document.querySelectorAll('.sw').forEach((b) => b.addEventListener('click', () => {
+        const g = b.dataset.g;
+        document.querySelectorAll('.sw').forEach((x) => x.classList.toggle('on', x === b));
+        imgs.forEach((i) => i.classList.toggle('on', i.dataset.g === g));
+        document.getElementById('swName').textContent = G[g].name;
+        document.getElementById('stageCap').textContent = G[g].cap;
+        document.documentElement.style.setProperty('--glaze', G[g].c);
+    }));
+})();
+</script>
+</body>
+</html>

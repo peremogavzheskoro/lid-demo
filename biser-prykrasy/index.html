@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Прикраси з бісеру ручної роботи · лукбук</title>
+<meta name="description" content="Кольє з бісерними ягодами й листям, комплект з блакитних намистин із сережками, джгут із жуком і блакитне кольє з квіткою. Ручна робота.">
+<meta property="og:title" content="Прикраси з бісеру ручної роботи">
+<meta property="og:image" content="img/berry.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Prata&family=Raleway:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/demo.css">
+<style>
+:root{--milk:#faf6ef;--knit:#f1e9dc;--ink:#2b2a28;--mute:#7b746b;--berry:#c2193f;--leaf:#2f7d46;--sky:#7fa6c0;--sea:#1f6f68;--line:#e6dccb}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Raleway,system-ui,sans-serif;background:var(--milk);color:var(--ink);line-height:1.65;font-size:16px;padding-bottom:78px}
+h1,h2,h3{font-family:Prata,Georgia,serif;font-weight:400;line-height:1.12}
+img{display:block;max-width:100%;height:auto}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.it{font-style:italic;color:var(--mute)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--ink);color:#fff;text-decoration:none;padding:15px 28px;border:0;border-radius:999px;font:700 15px Raleway,sans-serif;letter-spacing:.05em;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-2px);background:var(--berry)}
+
+/* hero: floating collage */
+.hero{position:relative;overflow:hidden;padding:46px 0 60px;text-align:center}
+.hero .it{font-size:17px}
+.hero h1{font-size:44px;max-width:760px;margin:10px auto 16px}
+.hero h1 span{color:var(--berry)}
+.hero p.lead{color:var(--mute);max-width:520px;margin:0 auto 26px;font-size:17px}
+.collage{position:relative;height:330px;max-width:760px;margin:36px auto 0}
+.collage img{position:absolute;border-radius:50%;object-fit:cover;box-shadow:0 26px 50px -26px rgba(0,0,0,.45);border:6px solid #fff;animation:float 7s ease-in-out infinite}
+.collage .a{width:220px;height:220px;left:50%;top:40px;margin-left:-110px;z-index:2}
+.collage .b{width:150px;height:150px;left:2%;top:120px;animation-delay:-2s}
+.collage .c{width:150px;height:150px;right:2%;top:10px;animation-delay:-4s}
+.collage .d{width:110px;height:110px;right:12%;top:200px;animation-delay:-1s}
+@keyframes float{50%{transform:translateY(-10px)}}
+@media (prefers-reduced-motion:reduce){.collage img{animation:none}}
+
+/* lookbook */
+.look{padding:70px 0 80px;background:var(--knit)}
+.look .head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;margin-bottom:26px}
+.look h2{font-size:38px}
+.arrows{display:none;gap:10px}
+.arrows button{width:52px;height:52px;border-radius:50%;border:1.5px solid var(--ink);background:transparent;font-size:20px;cursor:pointer;transition:.2s}
+.arrows button:hover{background:var(--ink);color:#fff}
+.rail{display:grid;grid-auto-flow:column;grid-auto-columns:86%;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:0 20px 20px;scrollbar-width:none}
+.rail::-webkit-scrollbar{display:none}
+.piece{scroll-snap-align:center;background:var(--milk);border-radius:22px;overflow:hidden;display:grid}
+.piece .ph{position:relative;aspect-ratio:4/5;overflow:hidden}
+.piece .ph img{width:100%;height:100%;object-fit:cover}
+.piece .no{position:absolute;left:18px;top:12px;font:400 64px Prata,serif;color:#fff;text-shadow:0 4px 20px rgba(0,0,0,.35)}
+.piece .t{padding:20px 22px 24px}
+.piece h3{font-size:26px;margin-bottom:6px}
+.piece p{color:var(--mute);font-size:15px;margin-bottom:14px}
+.piece .mini{display:flex;gap:8px;margin-bottom:16px}
+.piece .mini img{width:64px;height:64px;border-radius:12px;object-fit:cover;cursor:zoom-in}
+.fav{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--ink);background:transparent;border-radius:999px;padding:10px 18px;font:700 14px Raleway,sans-serif;cursor:pointer;transition:.2s}
+.fav:before{content:'♡';font-size:17px;line-height:1}
+.fav.added{background:var(--berry);border-color:var(--berry);color:#fff}
+.fav.added:before{content:'♥'}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:6px}
+.dots i{width:8px;height:8px;border-radius:999px;background:#d3c6b2;transition:width .3s,background .3s}
+.dots i.on{width:26px;background:var(--ink)}
+
+/* close-ups: editorial grid */
+.close{padding:80px 0}
+.close h2{font-size:38px;margin-bottom:8px}
+.close .it{margin-bottom:30px}
+.ed{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ed figure{position:relative;border-radius:18px;overflow:hidden;cursor:zoom-in}
+.ed figure.tall{grid-row:span 2}
+.ed img{width:100%;height:100%;object-fit:cover;transition:transform .9s}
+.ed figure:hover img{transform:scale(1.07)}
+.ed figcaption{position:absolute;left:12px;bottom:12px;background:rgba(250,246,239,.92);padding:5px 12px;border-radius:999px;font-size:13px;font-weight:600}
+
+/* lightbox */
+.lb{position:fixed;inset:0;z-index:90;background:rgba(20,18,16,.9);display:flex;align-items:center;justify-content:center;padding:20px}
+.lb[hidden]{display:none}
+.lb img{max-height:86vh;border-radius:14px}
+.lb button{position:absolute;top:16px;right:16px;width:46px;height:46px;border-radius:50%;border:0;background:#fff;font-size:22px;cursor:pointer}
+
+/* order steps */
+.steps{padding:80px 0;background:#fff}
+.steps h2{font-size:38px;margin-bottom:30px}
+.srow{display:grid;gap:26px}
+.srow>div{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:start}
+.srow b{font:italic 400 58px/0.9 Prata,serif;color:var(--berry)}
+.srow h3{font-size:22px;margin-bottom:2px}
+.srow p{color:var(--mute)}
+.qa{display:grid;gap:14px;margin-top:50px}
+.qa details{background:var(--milk);border-radius:16px;padding:0 20px}
+.qa summary{list-style:none;cursor:pointer;padding:18px 0;font-weight:700;display:flex;justify-content:space-between;gap:14px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:after{content:'↓';color:var(--berry);transition:transform .25s}
+.qa details[open] summary:after{transform:rotate(180deg)}
+.qa details p{color:var(--mute);padding-bottom:18px}
+
+/* order */
+.order{padding:80px 0 96px;background:linear-gradient(180deg,var(--knit),var(--milk))}
+.card{max-width:600px;margin:0 auto;background:#fff;border-radius:28px;padding:32px 24px;box-shadow:0 40px 80px -50px rgba(0,0,0,.4)}
+.card h2{font-size:34px;text-align:center}
+.card .it{text-align:center;margin:6px 0 22px}
+.box{border:1.5px dashed var(--line);border-radius:16px;padding:12px 16px;margin-bottom:22px}
+.box b{display:block;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);margin-bottom:2px}
+label{display:block;font-weight:700;font-size:14px;margin-bottom:7px}
+input,textarea{width:100%;padding:15px 18px;border:1.5px solid var(--line);border-radius:14px;font:16px Raleway,sans-serif;margin-bottom:20px;background:var(--milk);color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+input:focus,textarea:focus{outline:none;border-color:var(--ink);background:#fff}
+.how2{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.how2 label{margin:0;cursor:pointer;font-weight:600}
+.how2 input{position:absolute;opacity:0;width:1px;height:1px}
+.how2 span{display:inline-block;padding:9px 16px;border-radius:999px;background:var(--milk);border:1.5px solid var(--line);font-size:14px;transition:.2s}
+.how2 input:checked+span{background:var(--ink);color:#fff;border-color:var(--ink)}
+.how2 input:focus-visible+span{outline:2px solid var(--berry)}
+form .btn{width:100%}
+
+footer{padding:34px 20px;text-align:center;font-size:14px;color:var(--mute)}
+footer a{color:var(--ink)}
+.sticky{position:fixed;left:0;right:0;bottom:0;z-index:50;background:rgba(250,246,239,.95);backdrop-filter:blur(8px);padding:12px 16px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:14px}
+.sticky span{font:400 19px Prata,serif;display:flex;align-items:center;gap:8px}
+.sticky #cartCount{background:var(--berry);color:#fff;font:700 12px Raleway,sans-serif;border-radius:999px;min-width:22px;height:22px;display:grid;place-items:center;padding:0 6px}
+.sticky .btn{padding:12px 20px}
+
+@media(min-width:860px){
+ .wrap{padding:0 32px}
+ .hero{padding:70px 0 80px}
+ .hero h1{font-size:68px}
+ .collage{height:400px}
+ .collage .a{width:300px;height:300px;margin-left:-150px}
+ .collage .b{width:200px;height:200px}
+ .collage .c{width:190px;height:190px}
+ .collage .d{width:140px;height:140px}
+ .look h2,.close h2,.steps h2{font-size:52px}
+ .arrows{display:flex}
+ .rail{grid-auto-columns:calc((100% - 32px) / 3);padding:0 32px 20px}
+ .ed{grid-template-columns:repeat(4,1fr);grid-auto-rows:240px}
+ .srow{grid-template-columns:repeat(3,1fr);gap:40px}
+ .qa{grid-template-columns:1fr 1fr}
+ .sticky{display:none}
+ body{padding-bottom:0}
+}
+</style>
+</head>
+<body data-site="biser-prykrasy">
+<div class="demo-ribbon">Демо-сайт від Lid-CRM за фото з Threads (@mis.s_pozzzitifff). Форма нікуди не надсилає дані. <a data-lid href="https://lid-crm.app/">Хочу такий сайт →</a></div>
+
+<header class="hero">
+ <div class="wrap">
+  <span class="it">прикраси з бісеру · ручна робота</span>
+  <h1>Кольє, які хочеться <span>роздивлятися</span></h1>
+  <p class="lead">Ягоди й листя з бісеру, блакитні намистини, жук із зеленим каменем і мереживна квітка. Чотири прикраси, у кожної свій характер.</p>
+  <a class="btn" href="#look">Дивитися прикраси</a>
+  <div class="collage" aria-hidden="true">
+   <img class="a" src="img/berry-d.jpg" width="600" height="600" alt="">
+   <img class="b" src="img/beetle-d.jpg" width="600" height="600" alt="">
+   <img class="c" src="img/blue-set-ear.jpg" width="600" height="600" alt="">
+   <img class="d" src="img/sky-flower.jpg" width="600" height="600" alt="">
+  </div>
+ </div>
+</header>
+
+<section class="look" id="look">
+ <div class="wrap head">
+  <div><span class="it">лукбук</span><h2>Чотири прикраси</h2></div>
+  <div class="arrows"><button type="button" data-dir="-1" aria-label="Назад">←</button><button type="button" data-dir="1" aria-label="Далі">→</button></div>
+ </div>
+ <div class="rail" id="rail">
+  <article class="piece"><div class="ph"><img src="img/berry.jpg" width="900" height="900" alt="Кольє з бісерними ягодами, листям і квіткою" loading="lazy"><span class="no">01</span></div>
+   <div class="t"><h3>Кольє «Шипшина»</h3><p>Джгут з коричневого й фіолетового бісеру, гілка з зеленим листям, ніжна квітка і гроно червоних гранованих ягід.</p>
+   <div class="mini"><img src="img/berry-d.jpg" width="600" height="600" alt="Ягоди зблизька" loading="lazy"><img src="img/berry-leaf.jpg" width="600" height="600" alt="Листя й квітка зблизька" loading="lazy"></div>
+   <button class="fav" type="button" data-add="Кольє «Шипшина»">Відкласти</button></div></article>
+  <article class="piece"><div class="ph"><img src="img/blue-set.jpg" width="900" height="1195" alt="Комплект: кольє з блакитних намистин і сережки" loading="lazy"><span class="no">02</span></div>
+   <div class="t"><h3>Комплект «Блакить»</h3><p>Три ряди блакитних намистин з блискучими розділювачами, квіточки на краях і сережки в пару.</p>
+   <div class="mini"><img src="img/blue-set-ear.jpg" width="600" height="600" alt="Сережки зблизька" loading="lazy"></div>
+   <button class="fav" type="button" data-add="Комплект «Блакить»">Відкласти</button></div></article>
+  <article class="piece"><div class="ph"><img src="img/beetle.jpg" width="900" height="1195" alt="Джгут із зеленого бісеру з кулоном-жуком" loading="lazy" style="object-position:50% 70%"><span class="no">03</span></div>
+   <div class="t"><h3>Джгут «Жук»</h3><p>Зелений джгут з переливом, мідний бантик і жук з овальним зеленим каменем та лапками з бісеру.</p>
+   <div class="mini"><img src="img/beetle-d.jpg" width="600" height="600" alt="Жук зблизька" loading="lazy"></div>
+   <button class="fav" type="button" data-add="Джгут «Жук»">Відкласти</button></div></article>
+  <article class="piece"><div class="ph"><img src="img/sky.jpg" width="900" height="1195" alt="Блакитне кольє з мереживною квіткою і бантом" loading="lazy"><span class="no">04</span></div>
+   <div class="t"><h3>Кольє «Небо»</h3><p>Блакитний джгут, мереживні пелюстки з кристаликами, квітка з перламутровими намистинами й підвіска-крапля.</p>
+   <div class="mini"><img src="img/sky-bow.jpg" width="600" height="600" alt="Пелюстки зблизька" loading="lazy"><img src="img/sky-flower.jpg" width="600" height="600" alt="Квітка зблизька" loading="lazy"></div>
+   <button class="fav" type="button" data-add="Кольє «Небо»">Відкласти</button></div></article>
+ </div>
+ <div class="dots" id="dots"><i class="on"></i><i></i><i></i><i></i></div>
+</section>
+
+<section class="close">
+ <div class="wrap">
+  <h2 data-motion>Зблизька</h2>
+  <p class="it">Натисніть на фото, щоб роздивитись.</p>
+  <div class="ed" data-motion="stagger">
+   <figure class="tall"><img src="img/berry-d.jpg" width="600" height="600" alt="Червоні ягоди з бісеру" loading="lazy"><figcaption>ягоди</figcaption></figure>
+   <figure><img src="img/sky-bow.jpg" width="600" height="600" alt="Мереживні пелюстки" loading="lazy"><figcaption>пелюстки</figcaption></figure>
+   <figure><img src="img/blue-set-ear.jpg" width="600" height="600" alt="Сережки" loading="lazy"><figcaption>сережки</figcaption></figure>
+   <figure class="tall"><img src="img/beetle-d.jpg" width="600" height="600" alt="Жук з бісеру" loading="lazy"><figcaption>жук</figcaption></figure>
+   <figure><img src="img/berry-leaf.jpg" width="600" height="600" alt="Листя і квітка" loading="lazy"><figcaption>листя</figcaption></figure>
+   <figure><img src="img/sky-flower.jpg" width="600" height="600" alt="Квітка з намистин" loading="lazy"><figcaption>квітка</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="steps">
+ <div class="wrap">
+  <h2 data-motion>Як замовити</h2>
+  <div class="srow" data-motion="stagger">
+   <div><b>1</b><div><h3>Відкладіть прикрасу</h3><p>Натисніть «Відкласти» на тій, що сподобалась. Можна кілька.</p></div></div>
+   <div><b>2</b><div><h3>Залиште телефон</h3><p>І оберіть, як вам зручніше спілкуватися.</p></div></div>
+   <div><b>3</b><div><h3>Майстриня відповість</h3><p>Підкаже ціну, наявність і доставку.</p></div></div>
+  </div>
+  <div class="qa" data-motion="stagger">
+   <details><summary>Скільки коштує прикраса?</summary><p>Ціну називає майстриня. Залиште телефон, і вам відповідять.</p></details>
+   <details><summary>Можна зробити схожу в іншому кольорі?</summary><p>Напишіть про це в коментарі до заявки. Майстриня скаже, чи це можливо.</p></details>
+   <details><summary>Сережки продаються окремо від кольє?</summary><p>Запитайте в коментарі до заявки, майстриня підкаже.</p></details>
+   <details><summary>Як прикраса виглядає наживо?</summary><p>У коментарі до заявки можна попросити ще фото чи відео.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="order" id="order">
+ <div class="wrap">
+  <div class="card" data-motion>
+   <h2>Замовити</h2>
+   <p class="it">Залиште телефон, майстриня зв'яжеться з вами.</p>
+   <div class="box"><b>Відкладене</b><div id="cartList"></div></div>
+   <form data-demo>
+    <input type="hidden" name="product" value="Прикраса з бісеру">
+    <label for="name">Ваше ім'я</label>
+    <input id="name" name="name" type="text" required autocomplete="name" placeholder="Наприклад, Ірина">
+    <label for="phone">Телефон</label>
+    <input id="phone" name="phone" type="tel" required autocomplete="tel" inputmode="tel" placeholder="+38 (0__) ___-__-__" maxlength="19">
+    <label>Як зручніше зв'язатися?</label>
+    <div class="how2">
+     <label><input type="radio" name="via" value="дзвінок" checked><span>Дзвінок</span></label>
+     <label><input type="radio" name="via" value="Viber"><span>Viber</span></label>
+     <label><input type="radio" name="via" value="Telegram"><span>Telegram</span></label>
+    </div>
+    <label for="wish">Коментар (необов'язково)</label>
+    <textarea id="wish" name="wish" placeholder="Наприклад, хочу такий самий у червоному"></textarea>
+    <button class="btn" type="submit">Надіслати заявку</button>
+   </form>
+  </div>
+ </div>
+</section>
+
+<footer>Демо, зібране <a data-lid href="https://lid-crm.app/">Lid-CRM</a> за фото з Threads. Фото прикрас належать автору.</footer>
+<div class="sticky"><span>Відкладене <b id="cartCount" hidden>0</b></span><a class="btn" href="#order">Замовити</a></div>
+
+<div class="lb" id="lb" hidden><img id="lbImg" alt=""><button type="button" aria-label="Закрити">×</button></div>
+
+<div class="demo-modal" id="demoModal" hidden>
+ <div class="demo-card" role="dialog" aria-modal="true" aria-labelledby="dmT">
+  <div class="ok">✓</div>
+  <h3 id="dmT">Це демо, заявку не надіслано</h3>
+  <p>Прикраси: <b id="demoItems"></b></p>
+  <p>На справжньому сайті в Lid-CRM ця заявка вже:</p>
+  <ul><li>лежала б у CRM з прикрасами, телефоном і коментарем</li><li>ТТН Нової пошти робилась би прямо з картки замовлення</li><li>а майстриня отримала б ще й сповіщення в Telegram</li></ul>
+  <div class="row2"><a class="go" data-lid href="https://lid-crm.app/">Хочу такий сайт</a><button class="stay" type="button" data-close>Гортати далі</button></div>
+ </div>
+</div>
+<script src="../assets/demo.js" defer></script>
+<script>
+(function () {
+    // Lookbook rail: arrows scroll by one piece, dots follow the piece in view.
+    const rail = document.getElementById('rail');
+    const pieces = [...rail.children];
+    const dots = [...document.querySelectorAll('#dots i')];
+    const step = () => pieces[0].getBoundingClientRect().width + 16;
+    document.querySelectorAll('.arrows button').forEach((b) => b.addEventListener('click', () => rail.scrollBy({ left: step() * +b.dataset.dir, behavior: 'smooth' })));
+    rail.addEventListener('scroll', () => {
+        const i = Math.min(pieces.length - 1, Math.round(rail.scrollLeft / step()));
+        dots.forEach((d, k) => d.classList.toggle('on', k === i));
+    }, { passive: true });
+    // Lightbox for close-ups and thumbnails.
+    const lb = document.getElementById('lb'), lbImg = document.getElementById('lbImg');
+    document.querySelectorAll('.ed img, .piece .mini img').forEach((img) => img.addEventListener('click', () => {
+        lbImg.src = img.src; lbImg.alt = img.alt; lb.hidden = false;
+    }));
+    lb.addEventListener('click', () => { lb.hidden = true; });
+})();
+</script>
+</body>
+</html>
