@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>G. brands.stock · брендові кросівки зі стоку, Новояворівськ</title>
+<meta name="description" content="Кросівки Saucony і LOWA зі стоку. Полиця з парами, лінійка стопи і запит на ціну. Демо-сайт Lid-CRM.">
+<meta name="robots" content="noindex">
+<meta property="og:image" content="img/sq-brown.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/demo.css">
+<style>
+/* colours taken from the photos: kraft shoebox, its red edge, blue spruce, lime and teal soles, LOWA orange */
+:root{--kraft:#d4b385;--kraft2:#b89160;--paper:#f5eee3;--ink:#1d2124;--ink2:#2a3034;--spruce:#6d8d91;--spruce-d:#30474b;--lime:#d8e56f;--teal:#3f9ca1;--orange:#ee7d43;--red:#c5323b;--topo-k:none;--topo-d:none}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif;color:var(--ink);background:var(--paper)}
+img{display:block;max-width:100%}
+h1,h2,h3,.logo,.oz{font-family:Oswald,"Arial Narrow",sans-serif;font-weight:700;text-transform:uppercase;letter-spacing:.01em;line-height:1.02}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 clamp(16px,4vw,40px)}
+.btn{display:inline-flex;align-items:center;gap:10px;text-decoration:none;font:700 15px/1 "IBM Plex Sans",sans-serif;letter-spacing:.02em;padding:16px 24px;border-radius:6px;border:0;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:active{transform:translateY(1px)}
+.btn.ink{background:var(--ink);color:#fff;box-shadow:4px 4px 0 var(--red)}
+.btn.ink:hover{box-shadow:6px 6px 0 var(--red);transform:translate(-2px,-2px)}
+.btn.lime{background:var(--lime);color:var(--ink);box-shadow:4px 4px 0 #000}
+.btn.lime:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 #000}
+.btn.line{background:transparent;color:inherit;box-shadow:inset 0 0 0 2px currentColor}
+.btn.added{background:var(--teal);color:#fff;box-shadow:none}
+.btn.added:after{content:"✓"}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:50;background:var(--ink);color:#fff}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;height:60px;gap:12px}
+.logo{font-size:22px;text-decoration:none;display:flex;align-items:baseline}
+.logo i{font-style:normal;color:var(--lime)}
+.logo small{font:500 12px "IBM Plex Sans",sans-serif;text-transform:none;letter-spacing:.06em;color:#9aa6a8;margin-left:8px}
+.req{display:inline-flex;align-items:center;gap:8px;text-decoration:none;font-weight:700;font-size:14px;background:var(--red);padding:9px 14px;border-radius:5px;white-space:nowrap}
+.req span{background:#fff;color:var(--red);min-width:22px;height:22px;border-radius:11px;display:grid;place-items:center;font-size:12px;padding:0 6px}
+
+/* hero: the kraft shoebox lid */
+.hero{position:relative;overflow:hidden;background:var(--kraft);border-bottom:10px solid var(--red);box-shadow:inset 0 -14px 0 #e9dcc8}
+.hero .topo{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.hero .topo path{fill:none;stroke:#6b4f2d;stroke-opacity:.38;stroke-width:1.1;vector-effect:non-scaling-stroke}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(24px,5vw,64px);align-items:center;padding-top:clamp(36px,6vw,80px);padding-bottom:clamp(48px,7vw,96px)}
+.kick{display:inline-flex;gap:10px;align-items:center;font:600 13px "IBM Plex Sans",sans-serif;letter-spacing:.12em;text-transform:uppercase;margin-bottom:20px}
+.kick b{background:var(--ink);color:var(--lime);padding:5px 10px;border-radius:4px}
+.hero h1{font-size:clamp(44px,7.4vw,96px);color:var(--ink);margin-bottom:22px}
+.hero h1 span{display:block;color:var(--paper);-webkit-text-stroke:2px var(--ink);paint-order:stroke fill;text-shadow:5px 5px 0 var(--red)}
+.hero p{font-size:19px;max-width:500px;margin-bottom:30px;color:#3d2f1e}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.shot{position:relative;justify-self:center;width:min(100%,430px)}
+.shot .frame{position:relative;background:#fff;padding:12px 12px 56px;transform:rotate(2.5deg);box-shadow:0 30px 60px -30px rgba(40,25,10,.7)}
+.shot .frame img{aspect-ratio:3/4;object-fit:cover;width:100%}
+.shot .frame figcaption{position:absolute;left:14px;right:14px;bottom:14px;display:flex;justify-content:space-between;font:700 15px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.06em}
+.shot .frame figcaption i{font-style:normal;color:var(--orange)}
+.stamp{position:absolute;left:-46px;bottom:40px;width:150px;height:150px;animation:spin 22s linear infinite}
+.stamp text{font:700 12.5px Oswald,sans-serif;letter-spacing:1px;text-transform:uppercase;fill:var(--ink)}
+.stamp .c{fill:var(--lime);stroke:var(--ink);stroke-width:2}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media (prefers-reduced-motion:reduce){.stamp{animation:none}}
+
+/* marquee */
+.strip{background:var(--ink);color:#fff;padding:14px 0;font:600 16px Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase}
+.strip .track span{padding:0 22px;white-space:nowrap}
+.strip .track span:nth-child(odd){color:var(--lime)}
+
+/* shelf of shoeboxes */
+.shelfsec{position:relative;background:var(--ink) var(--topo-d) center/900px;color:#e9ecec;padding:72px 0 84px}
+.head2{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.head2 h2{font-size:clamp(34px,5vw,58px)}
+.head2 p{color:#a7b3b4;max-width:420px}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px}
+.chips button{font:600 14px "IBM Plex Sans",sans-serif;padding:9px 14px;border-radius:5px;border:1px solid #4a5357;background:transparent;color:#d5dcdc;cursor:pointer}
+.chips button.on{background:var(--lime);border-color:var(--lime);color:var(--ink)}
+.rack{display:grid;grid-template-columns:repeat(3,1fr);gap:0 18px;padding:0 0 8px}
+.slot{position:relative;padding:18px 0 0;border-bottom:12px solid #5a4630;box-shadow:0 10px 0 -2px #3b2e20}
+.box{position:relative;width:100%;display:grid;grid-template-columns:86px 1fr;gap:14px;align-items:center;text-align:left;padding:12px 14px;border:0;border-radius:3px 3px 0 0;cursor:pointer;color:var(--ink);font:inherit;background:var(--kraft) var(--topo-k) center/420px;box-shadow:inset 0 -6px 0 var(--red),inset 0 0 0 1px rgba(0,0,0,.18);transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,opacity .35s,filter .35s}
+.box img{width:86px;height:86px;object-fit:cover;border:3px solid #fff;box-shadow:0 4px 10px -4px rgba(0,0,0,.5)}
+.box .no{font:700 13px Oswald,sans-serif;letter-spacing:.1em;color:#6b4f2d}
+.box .br{display:block;font:700 22px/1 Oswald,sans-serif;text-transform:uppercase}
+.box .nm{display:block;font-size:13px;line-height:1.35;color:#4a3a26;margin-top:4px}
+.box .sw{display:flex;gap:4px;margin-top:8px}
+.box .sw i{width:16px;height:16px;border-radius:50%;box-shadow:inset 0 0 0 1px rgba(0,0,0,.25)}
+.box:hover{transform:translateY(-4px)}
+.box.on{transform:translateY(-14px) scale(1.03);box-shadow:inset 0 -6px 0 var(--red),0 0 0 3px var(--lime),0 22px 30px -16px #000}
+.box.off{opacity:.18;filter:grayscale(1);pointer-events:none}
+
+.stage{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(22px,4vw,56px);margin-top:46px;align-items:start}
+.photo{position:relative;aspect-ratio:3/4;overflow:hidden;border-radius:4px;background:var(--ink2);box-shadow:0 30px 60px -30px #000}
+.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo img.rise{clip-path:inset(100% 0 0 0);transform:translateY(12%);transition:clip-path .8s cubic-bezier(.7,0,.2,1),transform .8s cubic-bezier(.2,.8,.2,1)}
+.photo img.rise.up{clip-path:inset(0 0 0 0);transform:none}
+.photo .tag{position:absolute;right:14px;top:14px;background:var(--lime);color:var(--ink);font:700 13px Oswald,sans-serif;letter-spacing:.08em;text-transform:uppercase;padding:6px 10px;border-radius:3px}
+.info .no2{font:700 14px Oswald,sans-serif;letter-spacing:.14em;color:var(--lime)}
+.info h3{font-size:clamp(30px,4vw,46px);margin:8px 0 14px;color:#fff}
+.info p{color:#c4cdce;max-width:520px;margin-bottom:20px}
+.seen{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-bottom:24px}
+.seen li{font-size:14px;font-weight:600;padding:6px 12px;border-radius:4px;background:var(--ink2);border:1px dashed #5d686b;color:#e6eaea}
+.cu{display:flex;gap:14px;margin-bottom:28px;flex-wrap:wrap}
+.cu figure{width:150px;background:#fff;padding:6px 6px 0;transform:rotate(var(--r,-2deg));box-shadow:0 12px 20px -12px #000}
+.cu img{width:100%;aspect-ratio:1;object-fit:cover}
+.cu figcaption{font-size:12.5px;color:var(--ink);text-align:center;padding:6px 2px 8px;line-height:1.3}
+
+/* close-ups: die-cut stickers on kraft */
+.stickers{background:var(--kraft) var(--topo-k) center/700px;padding:80px 0 90px}
+.stickers h2{font-size:clamp(34px,5vw,58px);margin-bottom:8px}
+.stickers .lead{max-width:560px;margin-bottom:34px;color:#3d2f1e}
+.sheet{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,2.6vw,30px)}
+.st{position:relative;background:#fff;padding:9px;border-radius:14px;transform:rotate(var(--r,0deg));box-shadow:0 14px 24px -16px rgba(40,25,10,.85);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.st.wide{grid-column:span 2}
+.st img{border-radius:8px;width:100%;aspect-ratio:1;object-fit:cover}
+.st{display:flex;flex-direction:column}
+.st.wide img{flex:1;min-height:0;height:0;aspect-ratio:auto}
+.st figcaption{font:600 14px "IBM Plex Sans",sans-serif;padding:9px 4px 3px;line-height:1.35}
+.st:after{content:"";position:absolute;right:0;bottom:0;width:0;height:0;border-radius:0 0 14px 0;background:linear-gradient(135deg,#f3efe9 45%,#cfc6b8 50%,transparent 52%);transition:width .3s,height .3s}
+.st:hover{transform:rotate(0) translateY(-6px) scale(1.02)}
+.st:hover:after{width:42px;height:42px}
+
+/* foot ruler */
+.ruler{background:var(--spruce-d);color:#eef3f3;padding:84px 0}
+.ruler .wrap{display:grid;grid-template-columns:1fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}
+.ruler h2{font-size:clamp(34px,5vw,58px);margin-bottom:16px}
+.ruler h2 em{font-style:normal;color:var(--lime)}
+.ruler p{color:#c3d3d4;margin-bottom:16px;max-width:500px}
+.ruler ol{margin:0 0 26px 20px;color:#dfe8e8}
+.ruler ol li{margin-bottom:6px}
+.meter{background:var(--paper);color:var(--ink);border-radius:6px;padding:28px clamp(18px,3vw,32px) 26px;box-shadow:10px 10px 0 var(--lime)}
+.meter .val{font:700 clamp(56px,9vw,96px)/1 Oswald,sans-serif;display:flex;align-items:baseline;gap:8px}
+.meter .val small{font-size:24px;color:#7a6a55}
+.footbox{position:relative;height:250px;margin:14px 0 6px;display:flex;align-items:flex-end;justify-content:center}
+.footbox svg{height:100%;width:auto;transition:height .25s ease-out;overflow:visible}
+.footbox .sole{fill:var(--kraft);stroke:var(--ink);stroke-width:3}
+.footbox .len{stroke:var(--red);stroke-width:2.5;stroke-dasharray:6 5}
+.tape{height:34px;margin-top:10px;background:repeating-linear-gradient(90deg,var(--ink) 0 1.5px,transparent 1.5px 10%),repeating-linear-gradient(90deg,#8b7a63 0 1px,transparent 1px 2%);background-size:100% 100%,100% 50%;background-repeat:no-repeat;border-top:2px solid var(--ink);position:relative}
+.tape .labs{position:absolute;left:0;right:0;top:36px;display:flex;justify-content:space-between;font:600 12px "IBM Plex Sans",sans-serif;color:#6b5a45}
+.tape .mk{position:absolute;top:-14px;width:0;height:0;margin-left:-8px;border:8px solid transparent;border-top:12px solid var(--red);transition:left .2s}
+.meter input[type=range]{width:100%;margin:40px 0 18px;accent-color:var(--red);height:28px;cursor:pointer}
+.meter .btn{width:100%;justify-content:center}
+
+/* trail of steps */
+.trail{padding:84px 0 70px}
+.trail h2{font-size:clamp(34px,5vw,58px);margin-bottom:40px}
+.path{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.path:before{content:"";position:absolute;left:4%;right:4%;top:26px;border-top:3px dashed var(--spruce)}
+.wp{position:relative;padding-top:70px}
+.wp b{position:absolute;top:0;left:0;width:54px;height:54px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--ink);display:grid;place-items:center}
+.wp b span{transform:rotate(45deg);font:700 18px Oswald,sans-serif;color:var(--lime)}
+.wp:last-child b{background:var(--red)}
+.wp:last-child b span{color:#fff}
+.wp h3{font-size:22px;margin-bottom:6px}
+.wp p{color:#5a4d3e;font-size:16px}
+
+/* faq */
+.faq{padding:0 0 80px}
+.faq h2{font-size:clamp(30px,4vw,44px);margin-bottom:18px}
+.faq details{border-top:2px solid var(--ink);padding:16px 0}
+.faq details:last-of-type{border-bottom:2px solid var(--ink)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;font:700 19px "IBM Plex Sans",sans-serif}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font:700 26px/1 Oswald,sans-serif;color:var(--red);transition:transform .25s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq details p{margin-top:10px;color:#4e4336;max-width:760px}
+
+/* order form: a box label with a barcode */
+.order{background:var(--ink) var(--topo-d) center/900px;color:#fff;padding:84px 0 96px}
+.order .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(24px,5vw,64px);align-items:center}
+.order h2{font-size:clamp(34px,5vw,58px);margin-bottom:14px}
+.order .wrap>div>p{color:#b5c0c1}
+.label{position:relative;background:var(--paper);color:var(--ink);border-radius:4px;padding:0 0 26px;box-shadow:0 30px 60px -30px #000}
+.label .code{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px clamp(18px,3vw,30px);border-bottom:2px dashed #b9a888}
+.label .bars{height:46px;flex:1;max-width:220px;background:repeating-linear-gradient(90deg,var(--ink) 0 3px,transparent 3px 5px,var(--ink) 5px 6px,transparent 6px 9px,var(--ink) 9px 13px,transparent 13px 15px)}
+.label .code b{font:700 22px Oswald,sans-serif;text-transform:uppercase;letter-spacing:.04em;text-align:right;line-height:1.1}
+.label .code b small{display:block;font:500 12px "IBM Plex Sans",sans-serif;letter-spacing:.08em;color:#7a6a55;text-transform:none}
+.label .body{padding:20px clamp(18px,3vw,30px) 0}
+.picked{background:#fff;border:1px solid #e0d4c0;border-radius:4px;padding:6px 14px;margin-bottom:16px}
+.picked>b{display:block;font:700 12px "IBM Plex Sans",sans-serif;text-transform:uppercase;letter-spacing:.12em;color:#8a7a62;padding-top:8px}
+.picked .cart-row:last-child{border-bottom:0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}
+.label label{display:block;font-weight:700;font-size:13px;letter-spacing:.04em;text-transform:uppercase;color:#6b5a45;margin-bottom:12px}
+.label input,.label textarea{display:block;width:100%;margin-top:4px;font:17px "IBM Plex Sans",sans-serif;color:var(--ink);padding:10px 2px;border:0;border-bottom:2px solid #cbb999;background:transparent;border-radius:0;outline:none;text-transform:none;letter-spacing:0}
+.label input:focus,.label textarea:focus{border-bottom-color:var(--red)}
+.label input.flash{animation:flash 1.2s}
+@keyframes flash{0%,40%{background:var(--lime)}}
+.label textarea{resize:vertical;min-height:60px}
+.label .btn{width:100%;justify-content:center;margin-top:8px}
+.label .hint{font-size:13px;color:#8a7a62;margin-top:10px;text-align:center}
+
+footer{background:#121517;color:#9aa6a8;text-align:center;padding:40px 20px 120px;font-size:15px}
+footer .logo{color:#fff;justify-content:center;margin-bottom:8px}
+footer a{color:#fff}
+
+.mbar{display:none}
+@media (max-width:860px){
+  .hero .wrap,.ruler .wrap,.order .wrap{grid-template-columns:1fr}
+  .shot{order:-1;width:min(86%,380px)}
+  .stamp{left:-26px;bottom:24px;width:120px;height:120px}
+  .rack{display:flex;overflow-x:auto;gap:0 12px;scroll-snap-type:x mandatory;padding:6px 2px 8px;scrollbar-width:none;margin:0 calc(-1 * clamp(16px,4vw,40px));padding-left:clamp(16px,4vw,40px);padding-right:clamp(16px,4vw,40px)}
+  .rack::-webkit-scrollbar{display:none}
+  .slot{flex:0 0 74%;scroll-snap-align:start;padding-top:22px}
+  .box.on{transform:translateY(-10px)}
+  .stage{grid-template-columns:1fr;margin-top:34px}
+  .photo{max-width:460px}
+  .sheet{grid-template-columns:repeat(2,1fr)}
+  .path{grid-template-columns:1fr 1fr;gap:34px 18px}
+  .path:before{display:none}
+  .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:70;justify-content:center;transform:translateY(130%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+  .mbar.show{transform:none}
+  .mbar a{width:100%;justify-content:center}
+}
+@media (max-width:460px){.logo small{display:none}.grid2{grid-template-columns:1fr}.cu figure{width:128px}.box{grid-template-columns:70px 1fr}.box img{width:70px;height:70px}.path{grid-template-columns:1fr}}
+</style>
+</head>
+<body data-site="g-brands-stock">
+<div class="demo-ribbon">Демо-сайт від Lid-CRM за фото з Threads (@g.brands.stock). Форма нікуди не надсилає дані. <a data-lid href="https://lid-crm.app/">Хочу такий сайт →</a></div>
+
+<div class="bar"><div class="wrap"><a class="logo" href="#top">G.<i>brands</i>.stock<small>Новояворівськ</small></a><a class="req" href="#order">Запит <span id="cartCount" hidden>0</span></a></div></div>
+
+<header class="hero" id="top">
+ <svg class="topo" id="heroTopo" aria-hidden="true" preserveAspectRatio="xMidYMid slice"></svg>
+ <div class="wrap">
+  <div data-motion>
+   <div class="kick"><b>stock / outlet</b>ТЦ «Яворина», 1 поверх</div>
+   <h1>Брендові кросівки <span>зі стоку</span></h1>
+   <p>Оригінальні Saucony і LOWA. Оберіть пару на полиці, а розмір підберемо по довжині вашої стопи.</p>
+   <div class="btns"><a class="btn ink" href="#polytsia">До полиці</a><a class="btn line" href="#stopa">Поміряти стопу</a></div>
+  </div>
+  <div class="shot" data-motion>
+   <figure class="frame"><img src="img/brown.jpg" alt="Коричневі кросівки LOWA із замші на тлі ялинки"><figcaption><span>LOWA</span><i>GORE-TEX на ярлику</i></figcaption></figure>
+   <svg class="stamp" viewBox="0 0 150 150" aria-hidden="true"><defs><path id="ring" d="M75 75m-56 0a56 56 0 1 1 112 0a56 56 0 1 1-112 0"/></defs><circle class="c" cx="75" cy="75" r="72"/><text><textPath href="#ring" textLength="345" lengthAdjust="spacing">оригінал · stock / outlet · оригінал · stock / outlet ·</textPath></text></svg>
+  </div>
+ </div>
+</header>
+
+<section class="strip" aria-label="Коротко про магазин"><div class="track"><span>Saucony</span><span>LOWA</span><span>stock / outlet</span><span>оригінал</span><span>відправка Новою поштою</span><span>ТЦ «Яворина», 1 поверх</span></div></section>
+
+<section class="shelfsec" id="polytsia">
+ <div class="wrap">
+  <div class="head2"><h2>Полиця</h2><p>Шість пар з фото. Торкніться коробки, і пара вийде з неї ближче.</p></div>
+  <div class="chips" id="chips">
+   <button class="on" type="button" data-f="all">Усі</button>
+   <button type="button" data-f="saucony">Saucony</button>
+   <button type="button" data-f="lowa">LOWA</button>
+   <button type="button" data-f="gtx">Ярлик GORE-TEX на фото</button>
+  </div>
+  <div class="rack" id="rack" role="tablist" aria-label="Пари"></div>
+  <div class="stage">
+   <div class="photo" id="photo"><img src="img/saucony.jpg" alt=""><span class="tag" id="ptag">01</span></div>
+   <div class="info" aria-live="polite">
+    <div class="no2" id="no2">01 / 06</div>
+    <h3 id="ttl"></h3>
+    <p id="txt"></p>
+    <ul class="seen" id="seen"></ul>
+    <div class="cu" id="cu"></div>
+    <div class="btns"><button class="btn lime" type="button" id="addBtn" data-add="">Додати в запит</button><a class="btn line" href="#order">Дізнатися ціну</a></div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="stickers">
+ <div class="wrap">
+  <h2>Зблизька</h2>
+  <p class="lead">Ярлики, шнурівка і підошва. Усе, що видно на фото продавця, без домальовок.</p>
+  <div class="sheet" data-motion="stagger">
+   <figure class="st" style="--r:-2deg"><img src="img/d-gtx.jpg" alt="" loading="lazy"><figcaption>ярлик GORE-TEX і помаранчеве LOWA на замші</figcaption></figure>
+   <figure class="st" style="--r:1.5deg"><img src="img/d-maddox.jpg" alt="" loading="lazy"><figcaption>напис MADDOX PRO біля шнурівки</figcaption></figure>
+   <figure class="st wide" style="--r:-1deg"><img src="img/d-tread.jpg" alt="" loading="lazy"><figcaption>рудий протектор під світлою підошвою</figcaption></figure>
+   <figure class="st" style="--r:2deg"><img src="img/d-toggle.jpg" alt="" loading="lazy"><figcaption>шнурівка з фіксаторами</figcaption></figure>
+   <figure class="st" style="--r:-1.5deg"><img src="img/d-dynapu.jpg" alt="" loading="lazy"><figcaption>оливкова підошва і протектор</figcaption></figure>
+   <figure class="st" style="--r:1deg"><img src="img/d-saucgtx.jpg" alt="" loading="lazy"><figcaption>GORE-TEX на носку Saucony</figcaption></figure>
+   <figure class="st" style="--r:-2.5deg"><img src="img/d-ripstop.jpg" alt="" loading="lazy"><figcaption>ріпстоп у клітинку з принтом</figcaption></figure>
+  </div>
+ </div>
+</section>
+
+<section class="ruler" id="stopa">
+ <div class="wrap">
+  <div data-motion>
+   <h2>Розмір <em>по стопі</em>, без вгадування</h2>
+   <p>Навіть найзручніша пара натиратиме, якщо розмір не той. Тому питаємо сантиметри, а не «який у вас зазвичай».</p>
+   <ol><li>Станьте на аркуш паперу біля стіни і обведіть стопу.</li><li>Поміряйте від п'яти до найдовшого пальця.</li><li>Посуньте повзунок і впишіть число в запит.</li></ol>
+   <p>Менеджер звірить ваші сантиметри з устілкою саме тієї пари, яку ви обрали.</p>
+  </div>
+  <div class="meter" data-motion>
+   <div class="val"><span id="cm">25,0</span><small>см</small></div>
+   <div class="footbox"><svg id="foot" viewBox="0 0 100 230" aria-hidden="true"><path class="sole" d="M50 8c18 0 30 10 32 30 2 22-3 40-5 62-2 20 6 38 6 62 0 34-16 58-33 58S17 196 17 166c0-22 6-36 4-56-2-26-12-42-10-68C13 18 31 8 50 8Z"/><line class="len" x1="92" y1="8" x2="92" y2="222"/><path d="M86 8h12M86 222h12" stroke="var(--red)" stroke-width="2.5"/></svg></div>
+   <div class="tape"><i class="mk" id="mk"></i><div class="labs"><span>21</span><span>23</span><span>25</span><span>27</span><span>29</span><span>31</span></div></div>
+   <input type="range" id="range" min="21" max="31" step="0.5" value="25" aria-label="Довжина стопи в сантиметрах">
+   <button class="btn ink" type="button" id="toForm">Вписати в запит</button>
+  </div>
+ </div>
+</section>
+
+<section class="trail">
+ <div class="wrap">
+  <h2>Як замовити</h2>
+  <div class="path" data-motion="stagger">
+   <div class="wp"><b><span>1</span></b><h3>Пара</h3><p>Оберіть на полиці одну або кілька.</p></div>
+   <div class="wp"><b><span>2</span></b><h3>Стопа</h3><p>Поміряйте сантиметри лінійкою вище.</p></div>
+   <div class="wp"><b><span>3</span></b><h3>Дзвінок</h3><p>Менеджер назве ціну і які розміри є в наявності.</p></div>
+   <div class="wp"><b><span>4</span></b><h3>Відправка</h3><p>Новою поштою або забираєте в ТЦ «Яворина».</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="faq">
+ <div class="wrap">
+  <h2>Питання</h2>
+  <details><summary>Чому на сайті немає цін?</summary><p>Ціну і наявні розміри менеджер називає на конкретну пару. Залиште номер у запиті, і вам передзвонять.</p></details>
+  <details><summary>Можна приміряти на місці?</summary><p>Магазин у Новояворівську, ТЦ «Яворина», 1 поверх.</p></details>
+  <details><summary>Як відправляєте?</summary><p>Новою поштою. Місто і відділення можна вписати одразу в запит.</p></details>
+  <details><summary>Не знаю свій розмір у цьому бренді</summary><p>Поміряйте стопу в сантиметрах. Менеджер підбере розмір під конкретну модель.</p></details>
+ </div>
+</section>
+
+<section class="order" id="order">
+ <div class="wrap">
+  <div data-motion>
+   <h2>Запит на пару</h2>
+   <p>Пари, які ви додали з полиці, і сантиметри з лінійки вже на бирці. Лишилось ім'я і телефон.</p>
+  </div>
+  <form class="label" data-demo data-motion>
+   <div class="code"><i class="bars" aria-hidden="true"></i><b>G. brands.stock<small>запит на ціну і розмір</small></b></div>
+   <div class="body">
+    <div class="picked"><b>Пари</b><div id="cartList"></div></div>
+    <div class="grid2">
+     <label>Ім'я<input name="name" autocomplete="given-name" placeholder="Як до вас звертатись"></label>
+     <label>Телефон<input type="tel" name="phone" autocomplete="tel" placeholder="+38 (0__) ___-__-__"></label>
+     <label>Довжина стопи<input name="foot" id="footIn" inputmode="decimal" placeholder="наприклад, 25,5 см"></label>
+     <label>Місто і відділення НП<input name="np" placeholder="Місто, номер відділення"></label>
+    </div>
+    <label>Коментар<textarea name="note" placeholder="Колір, для бігу чи на щодень, будь-що"></textarea></label>
+    <button class="btn ink" type="submit">Дізнатися ціну і розмір</button>
+    <p class="hint">Це демо, номер нікуди не піде.</p>
+   </div>
+  </form>
+ </div>
+</section>
+
+<footer><span class="logo">G.<i>brands</i>.stock</span>Новояворівськ, ТЦ «Яворина», 1 поверх · відправка Новою поштою<br>Демо-сайт зібрано в <a data-lid href="https://lid-crm.app/">Lid-CRM</a> з фото, які автор скинув у Threads. Фото належать автору.</footer>
+
+<div class="mbar" id="mbar"><a class="btn ink" href="#order">Дізнатися ціну</a></div>
+
+<div class="demo-modal" id="demoModal" hidden>
+ <div class="demo-card" role="dialog" aria-modal="true" aria-labelledby="dmT">
+  <div class="ok">✓</div>
+  <h3 id="dmT">Це демо, запит не надіслано</h3>
+  <p>У запиті: <b id="demoItems"></b></p>
+  <p>На справжньому сайті в Lid-CRM цей запит уже:</p>
+  <ul><li>лежав би в CRM з парою, довжиною стопи, відділенням і телефоном</li><li>ТТН Нової пошти робилась би прямо з картки замовлення</li><li>а вам прийшло б ще й сповіщення в Telegram</li></ul>
+  <div class="row2"><a class="go" data-lid href="https://lid-crm.app/">Хочу такий сайт</a><button class="stay" type="button" data-close>Гортати далі</button></div>
+ </div>
+</div>
+<script>
+(function () {
+    const $ = (s) => document.querySelector(s);
+
+    // Topographic lines like on the kraft shoebox: rings around a few peaks, bent by sines (seeded, same every visit).
+    let seed = 7;
+    const rnd = () => ((seed = (seed * 16807) % 2147483647) - 1) / 2147483646;
+    function topo(w, h, peaks, rings, step) {
+        let d = '';
+        for (let p = 0; p < peaks; p++) {
+            const cx = w * (0.1 + rnd() * 0.8), cy = h * (0.1 + rnd() * 0.8);
+            const f1 = rnd() * 6, f2 = rnd() * 6, f3 = rnd() * 6;
+            for (let k = 1; k <= rings; k++) {
+                const r = k * step;
+                for (let i = 0; i <= 96; i++) {
+                    const a = (i / 96) * Math.PI * 2;
+                    const rr = r * (1 + 0.2 * Math.sin(3 * a + f1 + k * 0.25) + 0.1 * Math.sin(5 * a + f2 - k * 0.2) + 0.05 * Math.sin(8 * a + f3));
+                    d += (i ? 'L' : 'M') + (cx + rr * Math.cos(a)).toFixed(1) + ' ' + (cy + rr * 0.72 * Math.sin(a)).toFixed(1);
+                }
+            }
+        }
+        return d;
+    }
+    const svgUrl = (d, w, h, color, op) => `url("data:image/svg+xml,${encodeURIComponent(`<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 ${w} ${h}'><path d='${d}' fill='none' stroke='${color}' stroke-opacity='${op}' stroke-width='1.2'/></svg>`)}")`;
+    const root = document.documentElement.style;
+    root.setProperty('--topo-k', svgUrl(topo(420, 420, 3, 7, 16), 420, 420, '#6b4f2d', 0.32));
+    root.setProperty('--topo-d', svgUrl(topo(900, 900, 4, 9, 22), 900, 900, '#d8e56f', 0.07));
+    const hero = $('#heroTopo');
+    hero.setAttribute('viewBox', '0 0 1400 800');
+    seed = 21;
+    for (let p = 0; p < 4; p++) {
+        const path = document.createElementNS('http://www.w3.org/2000/svg', 'path');
+        path.setAttribute('d', topo(1400, 800, 1, 12, 26));
+        hero.appendChild(path);
+        if (!matchMedia('(prefers-reduced-motion: reduce)').matches) {
+            const len = path.getTotalLength();
+            path.style.strokeDasharray = len;
+            path.style.strokeDashoffset = len;
+            path.animate([{ strokeDashoffset: len }, { strokeDashoffset: 0 }], { duration: 2600 + p * 500, delay: p * 180, easing: 'cubic-bezier(.4,0,.2,1)', fill: 'forwards' });
+        }
+    }
+
+    // The shelf: six shoeboxes; the chosen pair rises out of its box into the stage.
+    const pairs = [
+        { id: 'saucony', brand: 'Saucony', gtx: true, name: 'Saucony чорно-сірі', sw: ['#23272b', '#6f747a', '#a9adb3'],
+          text: 'Чорна сітка, сірі вставки і світла сіра підошва. На фото стоять на фірмовій коробці Saucony.',
+          seen: ['ярлик GORE-TEX на носку', 'сітчастий верх', 'коробка Saucony'], cu: [['d-saucgtx', 'GORE-TEX на носку'], ['d-box', 'коробка']] },
+        { id: 'maddox', brand: 'LOWA', gtx: true, name: 'LOWA Maddox Pro', sw: ['#8c8a8c', '#3f9ca1', '#d8e56f'],
+          text: 'Сіра замша і сітка, бірюзова смуга над лаймовою підошвою. Напис MADDOX PRO біля верхньої петлі.',
+          seen: ['ярлик GORE-TEX', 'замша і сітка', 'глибокий протектор'], cu: [['d-maddox', 'MADDOX PRO']] },
+        { id: 'brown', brand: 'LOWA', gtx: true, name: 'LOWA коричневі, замша', sw: ['#a37a4c', '#c9a1a0', '#ee7d43'],
+          text: 'Коричнева замша, рожева сітка в прорізах і помаранчеві вставки. Світла підошва з рудим протектором.',
+          seen: ['ярлик GORE-TEX', 'замша', 'рудий протектор'], cu: [['d-gtx', 'GORE-TEX і LOWA'], ['d-tread', 'протектор']] },
+        { id: 'sand', brand: 'LOWA', gtx: true, name: 'LOWA світлі, швидка шнурівка', sw: ['#d9d0c8', '#6b6a4a', '#b8923e'],
+          text: 'Світлий ріпстоп, оливкова підошва і гірчичні петлі. Шнурівка з фіксаторами, без вузлів.',
+          seen: ['два ярлики GORE-TEX', 'шнурівка з фіксаторами', 'підошва DYNAPU'], cu: [['d-toggle', 'фіксатори'], ['d-dynapu', 'підошва']] },
+        { id: 'graphite', brand: 'LOWA', gtx: false, name: 'LOWA графітові', sw: ['#3a3639', '#6e6a70', '#1d1d1f'],
+          text: 'Графітовий ріпстоп з принтом, чорний носок і темна підошва. Світлі петлі на шнурках.',
+          seen: ['ріпстоп у клітинку', 'чорний носок', 'світлі петлі шнурків'], cu: [['d-ripstop', 'ріпстоп з принтом']] },
+        { id: 'navy', brand: 'LOWA', gtx: false, name: 'LOWA темно-сині', sw: ['#3b4256', '#b9bcc4', '#f1f1ef'],
+          text: 'Темно-синя сітка зі світлими вставками, сіра підкладка і біла підошва. Логотип LOWA на носку.',
+          seen: ['сітчастий верх', 'шнурівка через петлі', 'біла підошва'], cu: [['d-mesh', 'сітка і шнурівка']] },
+    ];
+    const rack = $('#rack'), photo = $('#photo'), add = $('#addBtn');
+    let cur = -1;
+    pairs.forEach((p, i) => {
+        const slot = document.createElement('div');
+        slot.className = 'slot';
+        slot.innerHTML = `<button class="box" type="button" role="tab" data-i="${i}"><img src="img/sq-${p.id}.jpg" alt="" loading="lazy"><span><span class="no">0${i + 1}</span><span class="br">${p.brand}</span><span class="nm">${p.name.replace(p.brand + ' ', '')}</span><span class="sw">${p.sw.map((c) => `<i style="background:${c}"></i>`).join('')}</span></span></button>`;
+        slot.firstChild.onclick = () => pick(i, true);
+        rack.appendChild(slot);
+    });
+    function inCart(name) { return [...document.querySelectorAll('#cartList .cart-row span')].some((s) => s.textContent === name); }
+    function pick(i, scroll) {
+        if (i === cur) return;
+        const p = pairs[i];
+        rack.querySelectorAll('.box').forEach((b, k) => { b.classList.toggle('on', k === i); b.setAttribute('aria-selected', k === i); });
+        if (cur >= 0) {
+            const nx = document.createElement('img');
+            nx.className = 'rise';
+            nx.src = `img/${p.id}.jpg`;
+            nx.alt = p.name;
+            photo.insertBefore(nx, $('#ptag'));
+            requestAnimationFrame(() => requestAnimationFrame(() => nx.classList.add('up')));
+            setTimeout(() => { photo.querySelectorAll('img').forEach((o) => { if (o !== nx) o.remove(); }); nx.className = ''; }, 820);
+        } else {
+            photo.querySelector('img').alt = p.name;
+        }
+        $('#ptag').textContent = p.gtx ? 'GORE-TEX на ярлику' : `0${i + 1}`;
+        $('#no2').textContent = `0${i + 1} / 0${pairs.length} · ${p.brand}`;
+        $('#ttl').textContent = p.name;
+        $('#txt').textContent = p.text;
+        $('#seen').innerHTML = p.seen.map((s) => `<li>${s}</li>`).join('');
+        $('#cu').innerHTML = p.cu.map(([f, c], k) => `<figure style="--r:${k % 2 ? 2 : -2}deg"><img src="img/${f}.jpg" alt="" loading="lazy"><figcaption>${c}</figcaption></figure>`).join('');
+        add.dataset.add = p.name;
+        add.classList.toggle('added', inCart(p.name));
+        if (scroll && matchMedia('(max-width:860px)').matches) photo.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        cur = i;
+    }
+    pick(0, false);
+    add.addEventListener('click', () => setTimeout(() => add.classList.toggle('added', inCart(add.dataset.add)), 0));
+
+    // Filters dim the boxes that do not match.
+    document.querySelectorAll('#chips button').forEach((b) => b.addEventListener('click', () => {
+        document.querySelectorAll('#chips button').forEach((x) => x.classList.toggle('on', x === b));
+        const f = b.dataset.f;
+        const ok = (p) => f === 'all' || (f === 'gtx' ? p.gtx : p.brand.toLowerCase() === f);
+        rack.querySelectorAll('.box').forEach((x, k) => x.classList.toggle('off', !ok(pairs[k])));
+        if (!ok(pairs[cur])) pick(pairs.findIndex(ok), false);
+    }));
+
+    // Foot ruler: the outline grows with the centimetres; the number goes into the request.
+    const range = $('#range'), cm = $('#cm'), foot = $('#foot');
+    const fmt = (v) => v.toFixed(1).replace('.', ',');
+    function upd() {
+        const v = parseFloat(range.value);
+        cm.textContent = fmt(v);
+        foot.style.height = `${58 + (v - 21) * 4.2}%`;
+        $('#mk').style.left = `${(v - 21) * 10}%`;
+    }
+    range.addEventListener('input', upd);
+    upd();
+    $('#toForm').addEventListener('click', () => {
+        const inp = $('#footIn');
+        inp.value = `${fmt(parseFloat(range.value))} см`;
+        inp.classList.remove('flash'); void inp.offsetWidth; inp.classList.add('flash');
+        $('#order').scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Phone: a sticky "price" button once the hero is gone, hidden again at the form.
+    const mbar = $('#mbar');
+    const vis = { hero: true, order: false };
+    const io = new IntersectionObserver((es) => {
+        es.forEach((e) => { vis[e.target.id === 'order' ? 'order' : 'hero'] = e.isIntersecting; });
+        mbar.classList.toggle('show', !vis.hero && !vis.order);
+    });
+    io.observe($('#top'));
+    io.observe($('#order'));
+})();
+</script>
+<script src="../assets/demo.js" defer></script>
+</body>
+</html>
