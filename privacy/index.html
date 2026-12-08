@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Lid Threads Connector</title>
+<meta name="robots" content="noindex">
+<style>
+  :root{--ink:#1d2124;--muted:#5b6369;--line:#e3e0da;--bg:#faf8f4;--accent:#30474b}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{max-width:760px;margin:0 auto;padding:48px 20px 80px}
+  h1{font-size:30px;line-height:1.2;margin:0 0 6px}
+  h2{font-size:20px;margin:36px 0 8px;color:var(--accent)}
+  .meta{color:var(--muted);font-size:14px;margin:0 0 28px}
+  nav{display:flex;gap:14px;flex-wrap:wrap;font-size:14px;margin-bottom:28px}
+  nav a,a{color:var(--accent)}
+  ul{padding-left:20px}
+  li{margin:4px 0}
+  hr{border:0;border-top:1px solid var(--line);margin:56px 0}
+  .box{border:1px solid var(--line);background:#fff;border-radius:10px;padding:16px 18px}
+</style>
+</head>
+<body>
+<main>
+
+<h1>Privacy Policy</h1>
+<p class="meta">Lid Threads Connector, the Threads integration of the Lid-CRM service (lid-crm.app). Last updated: 8 December 2026.</p>
+<nav><a href="#en">English</a><a href="#delete">Data deletion</a><a href="#uk">Українською</a></nav>
+
+<section id="en">
+<h2>What the app is</h2>
+<p>Lid Threads Connector is a private tool used only by the Lid-CRM team to manage the Lid-CRM Threads account (@tabukeller). It is not offered to other Threads users and nobody else logs in to it. It helps the account owner:</p>
+<ul>
+  <li>publish posts the owner approved;</li>
+  <li>read replies to the account's posts and answer them;</li>
+  <li>find public Threads posts about online sales, CRM and small business by keyword, so the owner can join the conversation with a reply.</li>
+</ul>
+<p>Every post and every reply is reviewed and approved by a person before it is published. The app never publishes anything on its own.</p>
+
+<h2>What data the app uses</h2>
+<ul>
+  <li><b>The Lid-CRM account's own data:</b> its profile (id, username), its posts and the access token Meta issues for it.</li>
+  <li><b>Public content from other people:</b> the text, username, time and link of public replies to our posts and of public posts found by keyword search, as Threads returns them through the official Threads API.</li>
+</ul>
+<p>We do not collect private messages, contact details, location, passwords or payment data from Threads. We do not build profiles of people, do not sell or rent any data and do not use it for advertising.</p>
+
+<h2>How it is used and where it is kept</h2>
+<ul>
+  <li>The app runs on Cloudflare Workers. It keeps short notes in Cloudflare KV: which replies were already handled, the text of the reply card shown to the owner, and approved posts waiting to be published. Logs of suggested reply drafts are deleted automatically after 14 days.</li>
+  <li>The owner sees replies and search results in a private Telegram chat with the app's bot and approves the answer there.</li>
+  <li>To suggest a draft answer, the text of a public reply may be sent to Anthropic's Claude API. Anthropic processes it only to return the draft.</li>
+  <li>Data is used only to answer people in Threads on behalf of Lid-CRM and to see which of our posts get replies.</li>
+</ul>
+
+<h2>Sharing</h2>
+<p>We share data only with the service providers listed above (Meta Threads API, Cloudflare, Telegram, Anthropic), only as needed to run the app, or when the law requires it.</p>
+
+<h2>Retention</h2>
+<p>Notes about a reply are kept while they are needed to avoid answering the same reply twice, and are removed on request. Draft logs expire after 14 days. If the app is disconnected, its stored data is deleted.</p>
+
+<h2 id="delete">Data deletion</h2>
+<div class="box">
+<p>You can ask us to delete any data the app keeps about you (for example, the text of your reply or your username in our notes).</p>
+<ul>
+  <li>Write to us in Telegram: <a href="https://t.me/reeziat">t.me/reeziat</a>, or send a direct message to <a href="https://www.threads.com/@tabukeller">@tabukeller</a> in Threads.</li>
+  <li>Tell us your Threads username and, if you can, a link to the post or reply.</li>
+  <li>We delete the data within 7 days and confirm when it is done.</li>
+</ul>
+<p>Deleting your own reply or post in Threads also stops the app from reading it again.</p>
+</div>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <a href="https://t.me/reeziat">t.me/reeziat</a> or <a href="https://www.threads.com/@tabukeller">@tabukeller</a> in Threads.</p>
+</section>
+
+<hr>
+
+<section id="uk" lang="uk">
+<h1>Політика конфіденційності</h1>
+<p class="meta">Lid Threads Connector, інтеграція сервісу Lid-CRM (lid-crm.app) з Threads. Оновлено 8 грудня 2026.</p>
+
+<h2>Що це за застосунок</h2>
+<p>Lid Threads Connector це внутрішній інструмент команди Lid-CRM для ведення акаунта Lid-CRM у Threads (@tabukeller). Іншим користувачам Threads він не надається. Він допомагає власнику акаунта публікувати схвалені пости, читати відповіді під нашими постами й відповідати на них, а також знаходити за ключовими словами публічні пости про онлайн-продажі, CRM і малий бізнес, щоб долучитися до розмови. Кожен пост і кожну відповідь людина перевіряє й схвалює перед публікацією.</p>
+
+<h2>Які дані використовуються</h2>
+<p>Дані нашого акаунта (профіль, пости, токен доступу Meta) і публічний вміст інших людей: текст, ім'я користувача, час і посилання публічних відповідей під нашими постами та публічних постів, знайдених пошуком через офіційний Threads API. Ми не збираємо особисті повідомлення, контакти, геолокацію, паролі чи платіжні дані, не продаємо дані й не використовуємо їх для реклами.</p>
+
+<h2>Де зберігаються і з ким діляться</h2>
+<p>Застосунок працює на Cloudflare Workers і зберігає короткі нотатки в Cloudflare KV (які відповіді вже оброблено, текст картки для власника, схвалені пости в черзі). Журнал чернеток видаляється через 14 днів. Власник бачить відповіді в приватному чаті Telegram-бота. Для чернетки відповіді текст публічного коментаря може передаватися в Claude API від Anthropic. Інших отримувачів немає, крім випадків, коли цього вимагає закон.</p>
+
+<h2>Видалення даних</h2>
+<p>Напишіть нам у Telegram <a href="https://t.me/reeziat">t.me/reeziat</a> або в особисті повідомлення <a href="https://www.threads.com/@tabukeller">@tabukeller</a> у Threads, вкажіть своє ім'я користувача й, за можливості, посилання на пост чи відповідь. Ми видалимо дані протягом 7 днів і повідомимо про це.</p>
+</section>
+
+</main>
+</body>
+</html>
